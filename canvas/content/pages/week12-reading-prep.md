@@ -10,11 +10,8 @@ visibility: course_only
 1. [Four Types of Data Analytics](https://www.scnsoft.com/blog/4-types-of-data-analytics)
 2. [Nonresponse Bias](https://www.pewresearch.org/methods/2017/05/15/what-low-response-rates-mean-for-telephone-surveys/)
 3. [Bias and Error in Survey Research](/courses/{{ canvas_course_id }}/pages/reading-bias-error-in-survey-research-4-pages)
-4. [Survey Design](https://trinachi.github.io/data-design-builds/ch03.html) - skimming is acceptable.
-
-## Response bias and administrative error
-
-- [Response Bias and Administrative Error: Week 12 reference](/courses/{{ canvas_course_id }}/pages/response-bias-and-administrative-error). Read the short summary of the categories in the Bias Sources chart, with campus-survey examples.
+4. [Response Bias and Administrative Error](/courses/{{ canvas_course_id }}/pages/response-bias-and-administrative-error) - short summary of the categories in the Bias Sources chart, with campus-survey examples.
+5. [Survey Design](https://trinachi.github.io/data-design-builds/ch03.html) - skimming is acceptable.
 
 ## Watch before class
 

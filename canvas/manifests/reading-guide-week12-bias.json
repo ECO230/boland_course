@@ -16,7 +16,8 @@
       "Auspices bias", "Acquiescence bias", "Extremity bias",
       "Interviewer bias", "Social desirability bias", "Self-selection bias",
       "Interviewer error", "Data processing error", "Sample selection error",
-      "Interviewer cheating", "You are designing the study, not collecting data"
+      "Interviewer cheating", "You are designing the study, not collecting data",
+      "border: 1px solid #c5cbd3", "padding: 0.6rem", "background-color: #f2f4f7"
     ]
   }
 }
