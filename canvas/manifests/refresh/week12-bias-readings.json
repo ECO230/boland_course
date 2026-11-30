@@ -17,11 +17,11 @@
       "validation": {
         "required_text": [
           "Response bias and administrative error",
-          "https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html",
+          "/pages/response-bias-and-administrative-error",
           "Week 12 reference",
           "campus-survey examples"
         ],
-        "forbidden_text": ["ssrudlp.ssru.ac.th", "PDF pages 12-15"]
+        "forbidden_text": ["ssrudlp.ssru.ac.th", "PDF pages 12-15", "https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html"]
       }
     }
   ]

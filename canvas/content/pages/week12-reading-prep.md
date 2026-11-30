@@ -14,7 +14,7 @@ visibility: course_only
 
 ## Response bias and administrative error
 
-- [Response Bias and Administrative Error: Week 12 reference](https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html). Read the short summary of the categories in the Bias Sources chart, with campus-survey examples.
+- [Response Bias and Administrative Error: Week 12 reference](/courses/{{ canvas_course_id }}/pages/response-bias-and-administrative-error). Read the short summary of the categories in the Bias Sources chart, with campus-survey examples.
 
 ## Watch before class
 

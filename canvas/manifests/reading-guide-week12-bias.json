@@ -1,0 +1,22 @@
+{
+  "title": "Response Bias and Administrative Error",
+  "slug": "response-bias-and-administrative-error",
+  "source_path": "week12/readings/response-bias-administrative-error.qmd",
+  "published_url": "https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html",
+  "parent_slug": "week-12-reading-and-preparation",
+  "module_prefix": "Week 12:",
+  "sections": [
+    {"section": 4, "course_id": 870634, "module_id": 4667288},
+    {"section": 11, "course_id": 869206, "module_id": 4677014},
+    {"section": 12, "course_id": 870121, "module_id": 4679332}
+  ],
+  "validation": {
+    "table_count": 2,
+    "required_text": [
+      "Auspices bias", "Acquiescence bias", "Extremity bias",
+      "Interviewer bias", "Social desirability bias", "Self-selection bias",
+      "Interviewer error", "Data processing error", "Sample selection error",
+      "Interviewer cheating", "You are designing the study, not collecting data"
+    ]
+  }
+}

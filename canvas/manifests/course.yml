@@ -2283,6 +2283,18 @@ modules:
           kind: "canvas_quarto"
           published_url: "https://eco230.github.io/boland_course/week12/readings/bias-error-survey-research.html"
           match_method: "approved_canvas_native_quarto"
+      - key: "response-bias-and-administrative-error"
+        type: "WikiPage"
+        title: "Response Bias and Administrative Error"
+        position: 20
+        management: "repository"
+        publish_action: "synchronize"
+        placement_action: "omit_duplicate"
+        source:
+          path: "week12/readings/response-bias-administrative-error.qmd"
+          kind: "canvas_quarto"
+          published_url: "https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html"
+          match_method: "approved_canvas_native_quarto"
       - key: "reading-survey-design-data-design-textbook-okay-to-skim"
         type: "ExternalUrl"
         title: "Reading: Survey Design (Data & Design textbook- okay to skim)"
