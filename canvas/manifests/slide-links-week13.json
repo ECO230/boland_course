@@ -1,0 +1,13 @@
+{
+  "module_prefix": "Week 13:",
+  "title": "Week 13 Slides",
+  "link_title": "Week 13 Slides - Link",
+  "source_path": "week13/week_13.qmd",
+  "published_url": "https://eco230.github.io/boland_course/week13/week_13.html",
+  "published": false,
+  "sections": [
+    {"section": 4, "course_id": 870634},
+    {"section": 11, "course_id": 869206},
+    {"section": 12, "course_id": 870121}
+  ]
+}

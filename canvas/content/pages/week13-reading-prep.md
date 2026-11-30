@@ -16,6 +16,6 @@ visibility: course_only
 - [Chrispresso](https://youtu.be/CI3FRsSAa_U)
 - [Mark Rober](https://youtu.be/PmlRbfSavbI)
 - [3Blue1Brown](https://youtu.be/aircAruvnKk)
-- [Machine Learning via Silicon Valley](https://www.youtube.com/watch?v=vIci3C4JkL0)
+- [Machine Learning via Silicon Valley](https://www.youtube.com/watch?v=FnigvS_uI1w)
 - [Neural Network Playground](https://playground.tensorflow.org/)
 

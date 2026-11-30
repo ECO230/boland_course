@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {"section": 4, "course_id": 870634},
+    {"section": 11, "course_id": 869206},
+    {"section": 12, "course_id": 870121}
+  ],
+  "objects": [
+    {
+      "kind": "page",
+      "id": "week-12-reading-and-preparation",
+      "module_id": 4667288,
+      "source_path": "canvas/content/pages/week12-reading-prep.md",
+      "targets": {
+        "11": {"module_id": 4677014},
+        "12": {"module_id": 4679332}
+      },
+      "validation": {
+        "required_text": [
+          "Response bias and administrative error",
+          "https://ssrudlp.ssru.ac.th/data-file/teacher_work/file/f10659bf1b3e1b7c5f16765e811013c6.pdf#page=12",
+          "PDF pages 12-15",
+          "interviewer cheating",
+          "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/types-error"
+        ]
+      }
+    }
+  ]
+}

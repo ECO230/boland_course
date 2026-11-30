@@ -12,6 +12,11 @@ visibility: course_only
 3. [Bias and Error in Survey Research](/courses/{{ canvas_course_id }}/pages/reading-bias-error-in-survey-research-4-pages)
 4. [Survey Design](https://trinachi.github.io/data-design-builds/ch03.html) - skimming is acceptable.
 
+## Response bias and administrative error
+
+- [Survey errors: short overview (SSRU lecture handout, PDF)](https://ssrudlp.ssru.ac.th/data-file/teacher_work/file/f10659bf1b3e1b7c5f16765e811013c6.pdf#page=12). Read PDF pages 12-15. Page 14 summarizes acquiescence, extremity, interviewer, auspices, and social desirability bias; page 15 explains data processing error, sample selection error, interviewer error, and interviewer cheating. Compare these with the Bias Sources chart in lecture.
+- [Types of error (Australian Bureau of Statistics)](https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/types-error). Focus on **Non-sampling error** for examples of coverage, nonresponse, response, interviewer, and processing errors.
+
 ## Watch before class
 
 - [Random sampling](https://www.pewresearch.org/short-reads/2017/05/12/methods-101-random-sampling/)

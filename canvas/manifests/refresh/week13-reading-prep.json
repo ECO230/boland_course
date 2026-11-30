@@ -1,0 +1,26 @@
+{
+  "sections": [
+    {"section": 4, "course_id": 870634},
+    {"section": 11, "course_id": 869206},
+    {"section": 12, "course_id": 870121}
+  ],
+  "objects": [
+    {
+      "kind": "page",
+      "id": "week-13-reading-and-preparation",
+      "module_id": 4667289,
+      "source_path": "canvas/content/pages/week13-reading-prep.md",
+      "targets": {
+        "11": {"module_id": 4677015},
+        "12": {"module_id": 4679333}
+      },
+      "validation": {
+        "required_text": [
+          "Machine Learning via Silicon Valley",
+          "https://www.youtube.com/watch?v=FnigvS_uI1w"
+        ],
+        "forbidden_text": ["vIci3C4JkL0"]
+      }
+    }
+  ]
+}

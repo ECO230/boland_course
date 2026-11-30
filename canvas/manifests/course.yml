@@ -2398,7 +2398,7 @@ modules:
         position: 9
         management: "removed"
         publish_action: "omit_duplicate"
-        external_url: "https://www.youtube.com/watch?v=vIci3C4JkL0"
+        external_url: "https://www.youtube.com/watch?v=FnigvS_uI1w"
       - key: "neural-network-playground"
         type: "ExternalUrl"
         title: "Neural Network Playground"
@@ -2422,29 +2422,51 @@ modules:
           path: "canvas/content/assignments/guided-notes-07.md"
           kind: "canvas_markdown_template"
           match_method: "approved_canvas_native_migration"
+      - key: "week-13-slides"
+        type: "WikiPage"
+        title: "Week 13 Slides"
+        position: 13
+        management: "repository"
+        publish_action: "synchronize"
+        source:
+          path: "week13/week_13.qmd"
+          kind: "slides"
+          published_url: "https://eco230.github.io/boland_course/week13/week_13.html"
+          match_method: "embedded_site_url"
+      - key: "week-13-slides-link"
+        type: "ExternalUrl"
+        title: "Week 13 Slides - Link"
+        position: 14
+        management: "repository"
+        publish_action: "synchronize"
+        source:
+          path: "week13/week_13.qmd"
+          kind: "slides"
+          published_url: "https://eco230.github.io/boland_course/week13/week_13.html"
+          match_method: "direct_site_url"
       - key: "week13-slides-pptx"
         type: "Attachment"
         title: "Week13_Slides.pptx"
-        position: 13
+        position: 15
         management: "legacy_attachment"
         publish_action: "preserve"
         legacy_cartridge_path: "web_resources/Week13_Slides.pptx"
       - key: "lab"
         type: "ContextModuleSubHeader"
         title: "Lab"
-        position: 14
+        position: 16
         management: "structure"
         publish_action: "synchronize_structure"
       - key: "homework"
         type: "ContextModuleSubHeader"
         title: "Homework"
-        position: 15
+        position: 17
         management: "structure"
         publish_action: "synchronize_structure"
       - key: "project-2-research-proposal"
         type: "Assignment"
         title: "Project 2 - Research Proposal"
-        position: 17
+        position: 19
         management: "repository"
         publish_action: "synchronize"
         source:
