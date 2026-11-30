@@ -14,8 +14,7 @@ visibility: course_only
 
 ## Response bias and administrative error
 
-- [Survey errors: short overview (SSRU lecture handout, PDF)](https://ssrudlp.ssru.ac.th/data-file/teacher_work/file/f10659bf1b3e1b7c5f16765e811013c6.pdf#page=12). Read PDF pages 12-15. Page 14 summarizes acquiescence, extremity, interviewer, auspices, and social desirability bias; page 15 explains data processing error, sample selection error, interviewer error, and interviewer cheating. Compare these with the Bias Sources chart in lecture.
-- [Types of error (Australian Bureau of Statistics)](https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/types-error). Focus on **Non-sampling error** for examples of coverage, nonresponse, response, interviewer, and processing errors.
+- [Response Bias and Administrative Error: Week 12 reference](https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html). Read the short summary of the categories in the Bias Sources chart, with campus-survey examples.
 
 ## Watch before class
 

@@ -17,11 +17,11 @@
       "validation": {
         "required_text": [
           "Response bias and administrative error",
-          "https://ssrudlp.ssru.ac.th/data-file/teacher_work/file/f10659bf1b3e1b7c5f16765e811013c6.pdf#page=12",
-          "PDF pages 12-15",
-          "interviewer cheating",
-          "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/types-error"
-        ]
+          "https://eco230.github.io/boland_course/week12/readings/response-bias-administrative-error.html",
+          "Week 12 reference",
+          "campus-survey examples"
+        ],
+        "forbidden_text": ["ssrudlp.ssru.ac.th", "PDF pages 12-15"]
       }
     }
   ]

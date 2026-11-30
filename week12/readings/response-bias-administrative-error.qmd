@@ -1,0 +1,56 @@
+---
+title: "Response Bias and Administrative Error"
+subtitle: "Week 12 reference"
+format:
+  html:
+    toc: false
+    number-sections: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+A random sample can differ from the population by chance. That is **random sampling error**. Other errors arise from who participates, how people answer, or how the research is carried out. A larger sample does not automatically fix those problems.
+
+## Response bias
+
+**Response bias** occurs when the way people answer systematically distorts what we are trying to measure. Respondents may do this consciously or without realizing it.
+
+| Form | What happens | Campus-survey example |
+|---|---|---|
+| **Auspices bias** | Knowing or guessing who sponsors the study changes the answers. | Students rate dining more favorably when they think dining services will see their answers. |
+| **Acquiescence bias** | People tend to agree with statements regardless of their content. | A student agrees both that dining offers enough variety and that it needs more variety, without considering the difference. |
+| **Extremity bias** | People favor the endpoints of a rating scale, even when their views are more moderate. | A student selects only "very satisfied" or "very dissatisfied" for every dining item. |
+| **Interviewer bias** | The interviewer's presence, characteristics, tone, or reactions influence the answers. | An interviewer smiles at positive comments about dining, encouraging more positive responses. |
+| **Social desirability bias** | People give answers that make them look responsible, acceptable, or successful. | Students overstate class attendance or understate how often they skip class. |
+
+**Self-selection bias** concerns who responds, rather than how they answer. People who choose to participate may differ from those who do not. For example, students with especially strong dining complaints may be more likely to complete a voluntary survey. It appears under response bias in our lecture chart, but the problem is the makeup of the respondent group.
+
+**Nonresponse** is different: someone selected or invited does not respond, or skips a question. It creates bias when the missing responses differ in ways that matter for the result. A low response rate alone does not tell us how large that bias is.
+
+## Administrative error
+
+**Administrative error** arises from how researchers organize and carry out the study. These mistakes can occur during recruitment, interviewing, or data processing. Some are accidental; others involve deliberate misconduct.
+
+| Form | What happens | Campus-survey example |
+|---|---|---|
+| **Interviewer error** | The interviewer does not follow the procedure or records an answer incorrectly. | The interviewer skips a required question or records "15 minutes" as "50 minutes." |
+| **Data processing error** | Responses are entered, coded, combined, cleaned, or calculated incorrectly. | A reversed satisfaction scale is not recoded, so a high score is interpreted as satisfaction when it means dissatisfaction. |
+| **Sample selection error** | The planned selection procedure is carried out incorrectly or uses an inadequate list. | A survey intended for all students uses a list that omits off-campus students, or selected students are replaced with nearby friends. |
+| **Interviewer cheating** | The interviewer knowingly fabricates responses or claims to have completed work that was not done. | An interviewer fills in several questionnaires without contacting the selected students. |
+
+Interviewer **error** concerns the researcher's procedure or recording. Interviewer **bias** concerns the effect on the respondent's answer. The two can overlap. Sample selection error is also different from an unusual random draw: the selection process itself has gone wrong.
+
+## What can we do about it?
+
+- Use neutral questions, protect privacy, and pretest the survey.
+- Follow a documented recruitment and interview procedure; train and check interviewers.
+- Compare respondent characteristics with known population information. Matching demographics is useful evidence, but does not guarantee that other answers are representative.
+- Keep the original responses and check coding, duplicate records, missing values, and calculations.
+
+For Project 2, identify the errors your proposed study is most exposed to, explain how you would reduce them, and acknowledge what could remain. **You are designing the study, not collecting data or carrying out the analysis.**
+
+## Background
+
+The categories follow the Bias Sources chart in the Week 12 lecture. Examples are written for ECO 230. For broader guidance, see the [Australian Bureau of Statistics: Types of error](https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/types-error) and [AAPOR: Best Practices for Survey Research](https://aapor.org/standards-and-ethics/best-practices/).

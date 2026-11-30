@@ -61,6 +61,7 @@ project:
     - week03/readings/advanced-interpretation.qmd
     - week05/readings/problem-definition-examples.qmd
     - week12/readings/bias-error-survey-research.qmd
+    - week12/readings/response-bias-administrative-error.qmd
     - admin/final/Practice_Practicum_Guidelines.qmd
   resources:
     - shared/styles/accesibility.css
