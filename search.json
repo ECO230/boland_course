@@ -3484,5 +3484,40 @@
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Two Way ANOVA: Interaction",
     "text": "Two Way ANOVA: Interaction\nAn interaction plot compares male and female estimated marginal means across alcohol consumption.\n\nTwo Way ANOVA\n\n\n\nInteraction between factors\n\n\n\n\nAn interaction plot compares male and female estimated marginal means across alcohol consumption."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html",
+    "href": "week12/readings/response-bias-administrative-error.html",
+    "title": "Response Bias and Administrative Error",
+    "section": "",
+    "text": "A random sample can differ from the population by chance. That is random sampling error. Other errors arise from who participates, how people answer, or how the research is carried out. A larger sample does not automatically fix those problems."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#response-bias",
+    "href": "week12/readings/response-bias-administrative-error.html#response-bias",
+    "title": "Response Bias and Administrative Error",
+    "section": "Response bias",
+    "text": "Response bias\nResponse bias occurs when the way people answer systematically distorts what we are trying to measure. Respondents may do this consciously or without realizing it.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nAuspices bias\nKnowing or guessing who sponsors the study changes the answers.\nStudents rate dining more favorably when they think dining services will see their answers.\n\n\nAcquiescence bias\nPeople tend to agree with statements regardless of their content.\nA student agrees both that dining offers enough variety and that it needs more variety, without considering the difference.\n\n\nExtremity bias\nPeople favor the endpoints of a rating scale, even when their views are more moderate.\nA student selects only “very satisfied” or “very dissatisfied” for every dining item.\n\n\nInterviewer bias\nThe interviewer’s presence, characteristics, tone, or reactions influence the answers.\nAn interviewer smiles at positive comments about dining, encouraging more positive responses.\n\n\nSocial desirability bias\nPeople give answers that make them look responsible, acceptable, or successful.\nStudents overstate class attendance or understate how often they skip class.\n\n\n\nSelf-selection bias concerns who responds, rather than how they answer. People who choose to participate may differ from those who do not. For example, students with especially strong dining complaints may be more likely to complete a voluntary survey. It appears under response bias in our lecture chart, but the problem is the makeup of the respondent group.\nNonresponse is different: someone selected or invited does not respond, or skips a question. It creates bias when the missing responses differ in ways that matter for the result. A low response rate alone does not tell us how large that bias is."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#administrative-error",
+    "href": "week12/readings/response-bias-administrative-error.html#administrative-error",
+    "title": "Response Bias and Administrative Error",
+    "section": "Administrative error",
+    "text": "Administrative error\nAdministrative error arises from how researchers organize and carry out the study. These mistakes can occur during recruitment, interviewing, or data processing. Some are accidental; others involve deliberate misconduct.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nInterviewer error\nThe interviewer does not follow the procedure or records an answer incorrectly.\nThe interviewer skips a required question or records “15 minutes” as “50 minutes.”\n\n\nData processing error\nResponses are entered, coded, combined, cleaned, or calculated incorrectly.\nA reversed satisfaction scale is not recoded, so a high score is interpreted as satisfaction when it means dissatisfaction.\n\n\nSample selection error\nThe planned selection procedure is carried out incorrectly or uses an inadequate list.\nA survey intended for all students uses a list that omits off-campus students, or selected students are replaced with nearby friends.\n\n\nInterviewer cheating\nThe interviewer knowingly fabricates responses or claims to have completed work that was not done.\nAn interviewer fills in several questionnaires without contacting the selected students.\n\n\n\nInterviewer error concerns the researcher’s procedure or recording. Interviewer bias concerns the effect on the respondent’s answer. The two can overlap. Sample selection error is also different from an unusual random draw: the selection process itself has gone wrong."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
+    "href": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
+    "title": "Response Bias and Administrative Error",
+    "section": "What can we do about it?",
+    "text": "What can we do about it?\n\nUse neutral questions, protect privacy, and pretest the survey.\nFollow a documented recruitment and interview procedure; train and check interviewers.\nCompare respondent characteristics with known population information. Matching demographics is useful evidence, but does not guarantee that other answers are representative.\nKeep the original responses and check coding, duplicate records, missing values, and calculations.\n\nFor Project 2, identify the errors your proposed study is most exposed to, explain how you would reduce them, and acknowledge what could remain. You are designing the study, not collecting data or carrying out the analysis."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#background",
+    "href": "week12/readings/response-bias-administrative-error.html#background",
+    "title": "Response Bias and Administrative Error",
+    "section": "Background",
+    "text": "Background\nThe categories follow the Bias Sources chart in the Week 12 lecture. Examples are written for ECO 230. For broader guidance, see the Australian Bureau of Statistics: Types of error and AAPOR: Best Practices for Survey Research."
   }
 ]
