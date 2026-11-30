@@ -3274,5 +3274,215 @@
     "title": "Week 12.2 - Sampling and Survey Research",
     "section": "What makes a survey good?",
     "text": "What makes a survey good?\n\nSurvey quality depends on:\n\nwho could be selected\nwho was selected\nwho responded\nwhat they were asked\nwhether the question measured what we think it measured\n\n\n\n\n\n\n\n\nBefore trusting a survey result\n\n\nAsk: who was in the frame, how were they sampled, who responded, and how was the question worded?"
+  },
+  {
+    "objectID": "week13/week_13.html#analytics",
+    "href": "week13/week_13.html#analytics",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Analytics",
+    "text": "Analytics\nFour circles rise from descriptive to prescriptive analytics as complexity and added value increase.\n\nDescriptive Analytics\n\n\n\nDiagnostic Analytics\n\n\n\nPredictive Analytics\n\n\n\nPrescriptive Analytics\n\n\n\n\n\n\n\n\n\n\n\nComplexity\n\n\n\nAdded Value"
+  },
+  {
+    "objectID": "week13/week_13.html#linear-regression-equations",
+    "href": "week13/week_13.html#linear-regression-equations",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Linear Regression Equations",
+    "text": "Linear Regression Equations\nStraight-line, regression, and multiple-regression equations; explanatory labels appear together on click.\n\nLinear Regression\n\n\n\nY = mX + b\n\n\n\nÅ¶ = b0 + b1X\n\n\n\nGeneral equation for a straight line\n\n\n\nEquation for a regression line\n\n\n\nÅ¶ = b0 + b1X1 + b2X2 + b3X3 + b4X4\n\n\n\nEquation for a multiple regression line\n\n\n\nRegression models are used to test if there is a relationship between variables. A regression model is the equation representing the line of best fit:"
+  },
+  {
+    "objectID": "week13/week_13.html#linear-regression",
+    "href": "week13/week_13.html#linear-regression",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Linear Regression",
+    "text": "Linear Regression\nScatterplot of company tenure and wage.\n\nLinear Regression\n\n\n\n\nScatterplot of company tenure and wage."
+  },
+  {
+    "objectID": "week13/week_13.html#forecasting",
+    "href": "week13/week_13.html#forecasting",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Forecasting",
+    "text": "Forecasting\nTwo time series with forecasts and widening uncertainty intervals.\n\nForecasting\n\n\n\n\nTwo time series with forecasts and widening uncertainty intervals."
+  },
+  {
+    "objectID": "week13/week_13.html#machine-readable-data",
+    "href": "week13/week_13.html#machine-readable-data",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Machine Readable Data",
+    "text": "Machine Readable Data\nA photograph, extracted features, and pixel values illustrate machine-readable data and feature engineering.\n\n\n\n\n\nMachine Readable Data\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA photograph, extracted facial features, and pixel values illustrate machine-readable data.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nA photograph, extracted facial features, and pixel values illustrate machine-readable data.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n[[[ 98 103 102]  [100 105 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  60  76]  [ 34  60  72]] [[ 99 104 103]  [101 106 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  76]  [ 34  60  72]]\n\n\n\n\n\n\n\n\n\n\n\nFeature Engineering"
+  },
+  {
+    "objectID": "week13/week_13.html#machine-readable-data-labeled",
+    "href": "week13/week_13.html#machine-readable-data-labeled",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Machine Readable Data: Labeled Data",
+    "text": "Machine Readable Data: Labeled Data\nThe red face box corresponds to the red entries in an illustrative pixel array. Other image pixels remain dark gray.\n\n\nMachine Readable Data\n\n\n\n\n\nLabeled Data\n\n\n\nTraining Data & Test Data\n\n\nExample pixel values\n[[[ 98 103 102]\n  [100 105 104]\n  [101 107 106]\n  ...,\n  [ 36  61  77]\n  [ 35  60  76]\n  [ 34  60  72]]\n\n [[ 99 104 103]\n  [101 106 105]\n  [103 109 108]\n  ...,\n  [ 37  62  78]\n  [ 35  60  76]\n  [ 34  60  72]]Face region\n\n\nThe values illustrate how the selected face region corresponds to part of an image array. They are schematic values, not measurements from this photograph."
+  },
+  {
+    "objectID": "week13/week_13.html#sigmoid-function",
+    "href": "week13/week_13.html#sigmoid-function",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Sigmoid Function",
+    "text": "Sigmoid Function\nAn S-shaped curve maps a linear score to values between zero and one.\n\nSigmoid Function\n\n\n\n\nAn S-shaped curve maps a linear score to values between zero and one.\n\n\n\n\nThe sigmoid function maps a continuous score to a value between zero and one. A cutoff turns that probability into a yes/no decision."
+  },
+  {
+    "objectID": "week13/week_13.html#training-the-facial-recognition-model",
+    "href": "week13/week_13.html#training-the-facial-recognition-model",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Training the Facial Recognition Model",
+    "text": "Training the Facial Recognition Model\nA neural network makes a first guess in the lower-left corner. Its white box and example values change during adjustment and repetition, ending at the red labeled answer.Training the Facial Recognition Model\n\n\nNot a Face\n\n\nFace\n\n\nFace\n\n\nDeep Learning Model\n\n\n\n\n\n\n\n\n\n\n\nPrediction\n\n\nLabeled answer\n\n\nExample pixel values\n\n\n[[[ 38  24  31]\n  [ 42  36  29]\n  [ 27  45  40]\n  ...,\n  [ 22  31  18]\n  [ 29  35  26]\n  [ 24  32  21]]][[[ 98 103 102]\n  [100 105 104]\n  [101 107 106]\n  ...,\n  [ 36  61  77]\n  [ 35  60  76]\n  [ 34  60  72]]]\n\n\n\n\n\nBox [x y w h]\n\n\nBox [x y w h]\n\n\n[8 98 50 48][50 30 58 62]\n\n\n\n\n\nAdjust\n\n\n\n\n\n\n\n\nRepeat for 4 million faces...\n\n\n\n\n\nOpenCV\n\n\nOpen Faces in the Wild\n\n\nTensorFlow Playground\n\n\n\n\nThese example pixel values and box coordinates are illustrative. Compare the white prediction with the red labeled answer. Adjustment changes the guess once; repetition tries several regions and ends at the labeled region. The later slides use the trained model to encode new faces without updating its weights. TensorFlow Playground is the demonstration linked in the Week 13 Canvas materials: https://playground.tensorflow.org/"
+  },
+  {
+    "objectID": "week13/week_13.html#training-the-model-with-our-data",
+    "href": "week13/week_13.html#training-the-model-with-our-data",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Training the Model with Our Data",
+    "text": "Training the Model with Our Data\nA photograph becomes machine-readable pixels, passes through the model, and becomes an array of 128 numbers.\n\n\n\n\n\nA photograph becomes machine-readable pixels, passes through the model, and becomes an array of 128 numbers.\n\n\n\n\n\n\n\n\n\n\n\nA photograph becomes machine-readable pixels, passes through the model, and becomes an array of 128 numbers.\n\n\n\n\n\n\n\n\n\n\n\nA photograph becomes machine-readable pixels, passes through the model, and becomes an array of 128 numbers.\n\n\n\n\n\n\n\n\n\n[[[ 98 103 102]  [100 105 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  60  76]  [ 34  60  72]] [[ 99 104 103]  [101 106 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  76]  [ 34  60  72]]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nOpen picture containing face\n\n\n\n\n\n\n\nConvert to a format the model understands\n\n\n\n\n\n\n\nTraining the Model with Our Data\n\n\n\n\n\n\n\nPass Data Through Facial Recognition Model\n\n\n\n\n\n\n\nEncode this specific face as an array of 128 numbers"
+  },
+  {
+    "objectID": "week13/week_13.html#using-the-model-with-our-data",
+    "href": "week13/week_13.html#using-the-model-with-our-data",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Using the Model with Our Data",
+    "text": "Using the Model with Our Data\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\nMonitor video stream for faces that can be encoded\n\n\n\n\n\n\n\nCompare encodings vs facial encodings I know\n\n\n\n\n\n\n\nReturn location and name of face that has been detected\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUsing the Model with Our Data\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWrite to a databaseWrite to a log fileSend a messageActivate a deviceAlert the authorities\n\n\n\n\n\n\n\nDo something [useful].\n\n\n\n\n\n\n\n[[[ 98 103 102]  [100 105 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  60  76]  [ 34  60  72]] [[ 99 104 103]  [101 106 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  76]  [ 34  60  72]]\n\n\n\n\n\n\n\n[[[ 88 103 102]  [100 218 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  7  76]  [ 34  60  72]] [[ 99 104 103]  [101 13 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  17]  [ 34  60  72]]"
+  },
+  {
+    "objectID": "week13/week_13.html#attention-in-a-medical-image",
+    "href": "week13/week_13.html#attention-in-a-medical-image",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Attention in a Medical Image",
+    "text": "Attention in a Medical Image\nA chest image; click to reveal the highlighted locations, including the embedded gorilla.\n\n\nA chest image; click to reveal the highlighted locations, including the embedded gorilla."
+  },
+  {
+    "objectID": "week13/week_13.html#classification",
+    "href": "week13/week_13.html#classification",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Classification",
+    "text": "Classification\nA crowd photograph with three face boxes introduces a customer-response classification question and common classification methods.\n\n\n\n\n\n\n\nClassification\n\n\n\n\n\n\n\n\n\n\n\nWho is likely to respond to our offer?\n\n\n\n\n\n\n\n\nLogistic Regression\n\n\nSupport Vector Machine (SVM)\n\n\nK Nearest Neighbors (K-NN)\n\n\nDecision Tree\n\n\nRandom Forest\n\n\nNaive Bayes\n\n\nNeural Net\n\n\n\n\nThe faces stand for customer records. A response model would use customer data, such as past purchases and responses to offers. The boxes make no claim about these people. Logistic regression connects to the sigmoid example."
+  },
+  {
+    "objectID": "week13/week_13.html#cluster-analysis",
+    "href": "week13/week_13.html#cluster-analysis",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Cluster Analysis",
+    "text": "Cluster Analysis\nUnassigned dots invite students to identify groups. One click reveals the original three cluster colors.\n\n\n\nCluster Analysis\n\n\n\n\n\n\n\nK-MeansAnomaly DetectionFeature Reduction\n\n\n\n\nWhich dots belong together?"
+  },
+  {
+    "objectID": "week13/week_13.html#roc-curves",
+    "href": "week13/week_13.html#roc-curves",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "ROC Curves",
+    "text": "ROC Curves\nA receiver operating characteristic curve is paired with classification distributions; click to reveal the threshold diagram.\n\nROC Curves\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTPR\n\n\n\nFPR\n\n\n\nReceiver Operating Characteristics (ROC)\n\n\n\nArea Under Curve (AUC) = 80.23%\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTP\n\n\n\nTN\n\n\n\nFN\n\n\n\nFP\n\n\n\n\n\nThreshold = 0.5"
+  },
+  {
+    "objectID": "week13/week_13.html#experiments",
+    "href": "week13/week_13.html#experiments",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Experiments",
+    "text": "Experiments\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\nExperiments\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\nSubjects\n\n\n\nTreatment\n\n\n\nOutcome\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects.\n\n\n\n\n\nSubjects receive a beer treatment, and the outcome is a changed group of subjects."
+  },
+  {
+    "objectID": "week13/week_13.html#control-group-vs-experimental-group",
+    "href": "week13/week_13.html#control-group-vs-experimental-group",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Control Group vs Experimental Group",
+    "text": "Control Group vs Experimental Group\nAn ordinary cat is compared with the same kind of cat wearing armor.\n\nControl Group vs Experimental Group\n\n\n\n\nAn ordinary cat is compared with the same kind of cat wearing armor.\n\n\n\n\n\nAn ordinary cat is compared with the same kind of cat wearing armor."
+  },
+  {
+    "objectID": "week13/week_13.html#confounds-and-extraneous-variables",
+    "href": "week13/week_13.html#confounds-and-extraneous-variables",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Confounds and Extraneous Variables",
+    "text": "Confounds and Extraneous Variables\nMoney, glasses, a light bulb, and a ring prompt discussion of confounds and extraneous variables.\n\nConfounds and Extraneous Variables\n\n\n\n\nMoney, glasses, a light bulb, and a ring prompt discussion of confounds and extraneous variables.\n\n\n\n\n\nMoney, glasses, a light bulb, and a ring prompt discussion of confounds and extraneous variables.\n\n\n\n\n\nMoney, glasses, a light bulb, and a ring prompt discussion of confounds and extraneous variables.\n\n\n\n\n\nMoney, glasses, a light bulb, and a ring prompt discussion of confounds and extraneous variables."
+  },
+  {
+    "objectID": "week13/week_13.html#demand-characteristics",
+    "href": "week13/week_13.html#demand-characteristics",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Demand Characteristics",
+    "text": "Demand Characteristics\nFive observations draw attention to sensations and behaviors that normally go unnoticed.\n\nDemand Characteristics â€“ Facts to Considerâ€¦\n\n\n\nâ– You hear a â€˜crackleâ€™ in your ears every time you swallow.â– Your nose is constantly in your peripheral vision.â– You can feel your clothes, your socks are constantly touching your feet, how can you NOT feel that?â– You know where all of the keys on your keyboard are.  Or do yoy?â– You have blinked approximately 10 times in the last minute, your brain edited it out for you.\n\n\n\nThe spelling in â€˜Or do yoy?â€™ is intentional. Use it to discuss how consciously thinking about the keyboard can disrupt a familiar action."
+  },
+  {
+    "objectID": "week13/week_13.html#internal-validity",
+    "href": "week13/week_13.html#internal-validity",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Internal Validity",
+    "text": "Internal Validity\nA single chain of black dominoes illustrates internal validity.\n\n\nA single chain of black dominoes illustrates internal validity.\n\n\n\n\nInternal Validity"
+  },
+  {
+    "objectID": "week13/week_13.html#external-validity",
+    "href": "week13/week_13.html#external-validity",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "External Validity",
+    "text": "External Validity\nSeveral sets of dominoes illustrate external validity.\n\n\nSeveral sets of dominoes illustrate external validity.\n\n\n\n\nExternal Validity"
+  },
+  {
+    "objectID": "week13/week_13.html#one-shot-design",
+    "href": "week13/week_13.html#one-shot-design",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "One Shot Design",
+    "text": "One Shot Design\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne Shot Design\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\n\nOne group receives a treatment and is measured afterward.\n\n\n\n\nExperimental Group\n\n\n\nPost - Treatment"
+  },
+  {
+    "objectID": "week13/week_13.html#one-group-pretest-posttest-design",
+    "href": "week13/week_13.html#one-group-pretest-posttest-design",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "One Group Pretest-Posttest Design",
+    "text": "One Group Pretest-Posttest Design\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nOne Group Pretest â€“ Posttest Design\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\nExperimental Group\n\n\n\nPre - Treatment\n\n\n\nPost - Treatment"
+  },
+  {
+    "objectID": "week13/week_13.html#static-group-design-quasiexperimental",
+    "href": "week13/week_13.html#static-group-design-quasiexperimental",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Static Group Design - Quasiexperimental",
+    "text": "Static Group Design - Quasiexperimental\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\nStatic Group Design - Quasiexperimental\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement.\n\n\n\n\nPost - Treatment\n\n\n\nExperimental Group\n\n\n\nControl Group\n\n\n\n\nA treated group is compared with an untreated water group without pre-treatment measurement."
+  },
+  {
+    "objectID": "week13/week_13.html#randomize",
+    "href": "week13/week_13.html#randomize",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Randomize",
+    "text": "Randomize\nDice represent randomization between an elaborate fun party and a plain water party.\n\nRandomize\n\n\n\n\nDice represent randomization between an elaborate fun party and a plain water party.\n\n\n\n\nFUN PARTY!Free BoozeApps â€“nâ€“ ZertsDJ Mahalanobis on the Ones and TwosFun people of your preferred genderPIE!\n\n\n\nNeat Water Party.Triscuit Inspired Crackers.Royalty Free Music.People present."
+  },
+  {
+    "objectID": "week13/week_13.html#pretest-posttest-control-group-design",
+    "href": "week13/week_13.html#pretest-posttest-control-group-design",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Pretest-Posttest Control Group Design",
+    "text": "Pretest-Posttest Control Group Design\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nPretest-Posttest Control Group Design\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\nPre - Treatment\n\n\n\nPost - Treatment\n\n\n\nExperimental Group\n\n\n\nControl Group\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured before and after treatment."
+  },
+  {
+    "objectID": "week13/week_13.html#posttest-only-control-group-design",
+    "href": "week13/week_13.html#posttest-only-control-group-design",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Posttest Only Control Group Design",
+    "text": "Posttest Only Control Group Design\nRandomized experimental and control groups are measured after treatment.\n\nPosttest Only Control Group Design\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\nPost - Treatment\n\n\n\nExperimental Group\n\n\n\nControl Group\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment.\n\n\n\n\n\nRandomized experimental and control groups are measured after treatment."
+  },
+  {
+    "objectID": "week13/week_13.html#factorial-design",
+    "href": "week13/week_13.html#factorial-design",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Factorial Design",
+    "text": "Factorial Design\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nFactorial Design\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\n\n\n\nTreatment 1\n\n\n\nControl Group\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\n\n\n\nTreatment 2\n\n\n\nMales\n\n\n\nFemales\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design.\n\n\n\n\n\nMale and female groups receive water, beer, or moonshine in a factorial design."
+  },
+  {
+    "objectID": "week13/week_13.html#anova-names",
+    "href": "week13/week_13.html#anova-names",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "ANOVA Names",
+    "text": "ANOVA Names\nANOVA names indicate the number of independent variables and how the variables were measured.\n\nNumber of Independent Variables -way how the variables were measured ANOVA\n\n\n\nOne-way independent ANOVATwo-way independent ANOVATwo-way mixed ANOVAThree-way repeated measures ANOVATwo-way repeated measures ANCOVAThree-way mixed MANCOVA"
+  },
+  {
+    "objectID": "week13/week_13.html#two-way-anova",
+    "href": "week13/week_13.html#two-way-anova",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Two-way ANOVA",
+    "text": "Two-way ANOVA\nTotal variation separates into model and residual components; model variation separates into A, B, and their interaction.\n\n\n\n\n\nSSTTotal Variability\n\n\n\nSSRUnexplained Variance\n\n\n\nSSMVariance explained by the experiment\n\n\n\n\n\n\n\n\n\n\n\nSystematic Variation \n\n\n\nUnsystematic Variation \n\n\n\nTwo-way ANOVA\n\n\n\nSSAVariance explained by the Variable A\n\n\n\nSSBVariance explained by the Variable B\n\n\n\nSSAxBVariance explained by interaction of A&B"
+  },
+  {
+    "objectID": "week13/week_13.html#two-way-anova-interaction",
+    "href": "week13/week_13.html#two-way-anova-interaction",
+    "title": "Week 13 - Advanced Analytics and Experimental Design",
+    "section": "Two Way ANOVA: Interaction",
+    "text": "Two Way ANOVA: Interaction\nAn interaction plot compares male and female estimated marginal means across alcohol consumption.\n\nTwo Way ANOVA\n\n\n\nInteraction between factors\n\n\n\n\nAn interaction plot compares male and female estimated marginal means across alcohol consumption."
   }
 ]
