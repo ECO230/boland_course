@@ -2460,8 +2460,8 @@ modules:
         type: "Attachment"
         title: "Week13_Slides.pptx"
         position: 15
-        management: "legacy_attachment"
-        publish_action: "preserve"
+        management: "removed"
+        publish_action: "omit_duplicate"
         legacy_cartridge_path: "web_resources/Week13_Slides.pptx"
       - key: "lab"
         type: "ContextModuleSubHeader"
