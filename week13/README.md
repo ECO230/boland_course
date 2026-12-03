@@ -24,7 +24,8 @@ guess, so the first reveal also works before the animation script initializes.
 The versioned stylesheet header and script URL refresh cached preview assets.
 The arrays and coordinates are schematic teaching values. Reverse navigation
 cancels pending steps and restores the corresponding guess. Print output uses
-the final answer, and reduced-motion preferences skip the timed search.
+the final answer. Reduced-motion preferences disable smooth movement while
+preserving all five timed teaching steps and their changing example values.
 Reveal fragments
 recreate the click builds on source slides 3, 8, 12, and 14. The enlarged
 facial-recognition diagram reveals input, prediction, adjustment, and repetition
