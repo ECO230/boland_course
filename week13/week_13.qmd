@@ -2,7 +2,7 @@
 title: "Week 13 - Advanced Analytics and Experimental Design"
 author: "Mike Boland"
 header-includes:
-  - '<link rel="stylesheet" href="week_13.css?v=20261130d">'
+  - '<link rel="stylesheet" href="week_13.css?v=20261203b">'
 resources:
   - media/images/**
   - week_13.js
@@ -630,89 +630,34 @@ These example pixel values and box coordinates are illustrative. Compare the whi
 </svg></div>
 ```
 
-## Attention in a Medical Image {#attention-in-a-medical-image .w13-source data-background-color="#ffffff" data-source-slide="11"}
-
-```{=html}
-<div class="w13-canvas"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" viewBox="0 0 960 720" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="w13-s11-desc"><desc id="w13-s11-desc">A chest image; click to reveal the highlighted locations, including the embedded gorilla.</desc><defs><clipPath id="w13-s11-o1026-crop"><rect width="955" height="716"/></clipPath></defs><rect width="960" height="720" fill="#ffffff"/>
-<g id="w13-s11-o1026" class="">
-<g transform="translate(2.5 2)">
-<g clip-path="url(#w13-s11-o1026-crop)"><image href="media/images/w13_gorilla.jpeg" x="-0" y="-0" width="955" height="716" preserveAspectRatio="none"><title>A chest image; click to reveal the highlighted locations, including the embedded gorilla.</title></image></g>
-</g>
-</g>
-
-<g id="w13-s11-o2" class="fragment w13-appear" data-fragment-index="0">
-<g transform="translate(224 544)"><rect width="33.412" height="43.692" rx="0" fill="rgba(255,255,0,0.3)" stroke="#ff0000" stroke-width="1.333"/><foreignObject x="0" y="0" width="33.412" height="43.692" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:center;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:center;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s11-o3" class="fragment w13-appear" data-fragment-index="0">
-<g transform="translate(704 208)"><rect width="73.412" height="96" rx="0" fill="rgba(255,255,0,0.3)" stroke="#ff0000" stroke-width="1.333"/><foreignObject x="0" y="0" width="73.412" height="96" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:center;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:center;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s11-o4" class="fragment w13-appear" data-fragment-index="0">
-<g transform="translate(344.544 224)"><rect width="33.412" height="43.692" rx="0" fill="rgba(255,255,0,0.3)" stroke="#ff0000" stroke-width="1.333"/><foreignObject x="0" y="0" width="33.412" height="43.692" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:center;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:center;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-</svg></div>
-```
-
 ## Classification {#classification .w13-source data-background-color="#ffffff" data-source-slide="12"}
 
 ```{=html}
-<div class="w13-canvas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="w13-s12-desc"><desc id="w13-s12-desc">A crowd photograph with three face boxes introduces a customer-response classification question and common classification methods.</desc><defs><clipPath id="w13-s12-o3-crop"><rect width="656" height="405.9"/></clipPath></defs><rect width="960" height="720" fill="#ffffff"/>
-
-
-
-<g id="w13-s12-o4" class="">
-
-
-
-<g transform="translate(24 32)"><foreignObject x="0" y="0" width="195.269" height="48.469" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:nowrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:32px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:32px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#333333;font-weight:700;font-style:normal;">Classification</span></div></div></foreignObject></g>
-
-
-
+<div class="w13-canvas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="w13-s12-desc">
+<desc id="w13-s12-desc">The original chest CT image appears once in the deck. Click to reveal the same three highlighted regions as the original presentation, including the embedded gorilla. The seven classification methods remain below the image.</desc>
+<rect width="960" height="720" fill="#ffffff"/>
+<text x="34" y="66" class="w13-revision-title">Classification</text>
+<text x="61.5" y="123" class="w13-classification-prompt">Which regions should be flagged for review?</text>
+<image id="w13-classification-lung" href="media/images/w13_gorilla.jpeg" x="200" y="143" width="550" height="412.36" preserveAspectRatio="xMidYMid meet"/>
+<g id="w13-classification-boxes" class="fragment w13-appear" data-fragment-index="0" aria-label="The three original highlighted regions" transform="translate(200 143) scale(0.575916230)">
+  <rect x="221.5" y="542" width="33.412" height="43.692" class="w13-original-highlight"/>
+  <rect x="701.5" y="206" width="73.412" height="96" class="w13-original-highlight"/>
+  <rect x="342.044" y="222" width="33.412" height="43.692" class="w13-original-highlight"/>
 </g>
-
-
-
-
-
-
-
-<g id="w13-classification-question"><foreignObject x="61.5" y="95" width="850" height="45" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:28px;line-height:1.15;text-align:left;"><span style="font-size:28px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Who is likely to respond to our offer?</span></div></div></foreignObject></g>
-
-
-<image id="w13-classification-crowd" href="media/images/w13_original_classification_crowd.png" x="128" y="150" width="640" height="396" preserveAspectRatio="xMidYMid meet"/>
-
-
-<g id="w13-classification-boxes" aria-label="Three illustrative face bounding boxes" class="fragment w13-appear w13-classification-boxes" data-fragment-index="0"><rect x="520.0" y="287.6" width="65.60000000000001" height="96.80000000000001" fill="none" stroke="#ffffff" stroke-width="3"/><rect x="648.0" y="325.20000000000005" width="61.6" height="76.80000000000001" fill="none" stroke="#ffffff" stroke-width="3"/><rect x="266.4" y="390.0" width="61.6" height="74.4" fill="none" stroke="#ffffff" stroke-width="3"/></g>
-
-
 <g><foreignObject x="61.5" y="574" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Logistic Regression</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="61.5" y="606" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Support Vector Machine (SVM)</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="61.5" y="638" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">K Nearest Neighbors (K-NN)</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="61.5" y="670" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Decision Tree</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="520" y="574" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Random Forest</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="520" y="606" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Naive Bayes</span></div></div></foreignObject></g>
-
-
 <g><foreignObject x="520" y="638" width="425" height="38" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:0;justify-content:flex-start;white-space:normal;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;"><span style="font-size:24px;font-family:Calibri,Arial,sans-serif;color:#222222;font-weight:400;">Neural Net</span></div></div></foreignObject></g>
-
-
 </svg></div>
 ```
 
-
 ::: notes
-The faces stand for customer records. A response model would use customer data, such as past purchases and responses to offers. The boxes make no claim about these people. Logistic regression connects to the sigmoid example.
+This replaces the separate medical-image slide: show the lung image only once. Click to reveal the same three highlighted regions, at the same image coordinates, as the original presentation. The gorilla is intentionally embedded in the original attention demonstration. Use the image to discuss identifying regions of interest and assigning categories; the highlights are not output from a trained model.
+
+Keep the methods as a quick list of common approaches. Logistic regression connects to the sigmoid example. A classification rule turns a score into a positive or negative prediction. The ROC slide uses those generic labels rather than a medical or customer-response scenario.
 :::
 
 ## Cluster Analysis {#cluster-analysis .w13-source data-background-color="#ffffff" data-source-slide="13"}
@@ -1066,92 +1011,84 @@ The faces stand for customer records. A response model would use customer data, 
 ## ROC Curves {#roc-curves .w13-source data-background-color="#ffffff" data-source-slide="14"}
 
 ```{=html}
-<div class="w13-canvas"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" viewBox="0 0 960 720" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="w13-s14-desc"><desc id="w13-s14-desc">A receiver operating characteristic curve is paired with classification distributions; click to reveal the threshold diagram.</desc><defs></defs><rect width="960" height="720" fill="#ffffff"/>
-<g id="w13-s14-o4" class="">
-<g transform="translate(19.78 15.063)"><foreignObject x="0" y="0" width="174.05" height="48.469" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:nowrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:32px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:32px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#333333;font-weight:700;font-style:normal;">ROC Curves</span></div></div></foreignObject></g>
+<div class="w13-canvas"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" preserveAspectRatio="xMidYMid meet" role="group" aria-labelledby="w13-s14-desc">
+<desc id="w13-s14-desc">Perfect separation on the left has a right-angle ROC curve. Overlapping negative and positive score distributions on the right produce a curved ROC. Click to reveal the threshold, true negatives and true positives, and the false-negative and false-positive regions on opposite sides of that threshold.</desc>
+<defs>
+<pattern id="w13-false-positive" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M -2 2 L 2 -2 M 0 7 L 7 0 M 5 9 L 9 5" stroke="#1f497d" stroke-width="1.4"/></pattern>
+<pattern id="w13-false-negative" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M -2 5 L 2 9 M 0 0 L 7 7 M 5 -2 L 9 2" stroke="#c0504d" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="960" height="720" fill="#ffffff"/>
+<text x="34" y="66" class="w13-revision-title">ROC Curves</text>
+<text x="61.5" y="110" class="w13-roc-intro">A threshold separates negative and positive predictions.</text>
+<line x1="480" y1="139" x2="480" y2="663" class="w13-roc-divider"/>
+<text x="88" y="160" class="w13-roc-heading">Perfect separation</text>
+<text x="550" y="160" class="w13-roc-heading">Overlapping scores</text>
+<text x="91" y="219" class="w13-roc-label w13-score-negative-label">Negative</text>
+<text x="336" y="219" class="w13-roc-label w13-score-positive-label">Positive</text>
+<text x="555" y="219" class="w13-roc-label w13-score-negative-label">Negative</text>
+<text x="798" y="219" class="w13-roc-label w13-score-positive-label">Positive</text>
+<path d="M 88.00 311 L 88.00 311.00 L 91.30 311.00 L 94.60 311.00 L 97.90 311.00 L 101.20 311.00 L 104.50 311.00 L 107.80 311.00 L 111.10 311.00 L 114.40 311.00 L 117.70 311.00 L 121.00 311.00 L 124.30 311.00 L 127.60 311.00 L 130.90 311.00 L 134.20 311.00 L 137.50 311.00 L 140.80 310.90 L 144.10 309.01 L 147.40 304.82 L 150.70 298.51 L 154.00 290.39 L 157.30 280.86 L 160.60 270.37 L 163.90 259.43 L 167.20 248.57 L 170.50 238.30 L 173.80 229.13 L 177.10 221.49 L 180.40 215.76 L 183.70 212.20 L 187.00 211.00 L 190.30 212.20 L 193.60 215.76 L 196.90 221.49 L 200.20 229.13 L 203.50 238.30 L 206.80 248.57 L 210.10 259.43 L 213.40 270.37 L 216.70 280.86 L 220.00 290.39 L 223.30 298.51 L 226.60 304.82 L 229.90 309.01 L 233.20 310.90 L 236.50 311.00 L 239.80 311.00 L 243.10 311.00 L 246.40 311.00 L 249.70 311.00 L 253.00 311.00 L 256.30 311.00 L 259.60 311.00 L 262.90 311.00 L 266.20 311.00 L 269.50 311.00 L 272.80 311.00 L 276.10 311.00 L 279.40 311.00 L 282.70 311.00 L 286.00 311.00 L 289.30 311.00 L 292.60 311.00 L 295.90 311.00 L 299.20 311.00 L 302.50 311.00 L 305.80 311.00 L 309.10 311.00 L 312.40 311.00 L 315.70 311.00 L 319.00 311.00 L 322.30 311.00 L 325.60 311.00 L 328.90 311.00 L 332.20 311.00 L 335.50 311.00 L 338.80 311.00 L 342.10 311.00 L 345.40 311.00 L 348.70 311.00 L 352.00 311.00 L 355.30 311.00 L 358.60 311.00 L 361.90 311.00 L 365.20 311.00 L 368.50 311.00 L 371.80 311.00 L 375.10 311.00 L 378.40 311.00 L 381.70 311.00 L 385.00 311.00 L 388.30 311.00 L 391.60 311.00 L 394.90 311.00 L 398.20 311.00 L 401.50 311.00 L 404.80 311.00 L 408.10 311.00 L 411.40 311.00 L 414.70 311.00 L 418.00 311.00 L 418.00 311 Z" fill="#4f81bd" fill-opacity=".12"/>
+<path d="M 88.00 311 L 88.00 311.00 L 91.30 311.00 L 94.60 311.00 L 97.90 311.00 L 101.20 311.00 L 104.50 311.00 L 107.80 311.00 L 111.10 311.00 L 114.40 311.00 L 117.70 311.00 L 121.00 311.00 L 124.30 311.00 L 127.60 311.00 L 130.90 311.00 L 134.20 311.00 L 137.50 311.00 L 140.80 311.00 L 144.10 311.00 L 147.40 311.00 L 150.70 311.00 L 154.00 311.00 L 157.30 311.00 L 160.60 311.00 L 163.90 311.00 L 167.20 311.00 L 170.50 311.00 L 173.80 311.00 L 177.10 311.00 L 180.40 311.00 L 183.70 311.00 L 187.00 311.00 L 190.30 311.00 L 193.60 311.00 L 196.90 311.00 L 200.20 311.00 L 203.50 311.00 L 206.80 311.00 L 210.10 311.00 L 213.40 311.00 L 216.70 311.00 L 220.00 311.00 L 223.30 311.00 L 226.60 311.00 L 229.90 311.00 L 233.20 311.00 L 236.50 311.00 L 239.80 311.00 L 243.10 311.00 L 246.40 311.00 L 249.70 311.00 L 253.00 311.00 L 256.30 311.00 L 259.60 311.00 L 262.90 311.00 L 266.20 311.00 L 269.50 311.00 L 272.80 310.90 L 276.10 309.01 L 279.40 304.82 L 282.70 298.51 L 286.00 290.39 L 289.30 280.86 L 292.60 270.37 L 295.90 259.43 L 299.20 248.57 L 302.50 238.30 L 305.80 229.13 L 309.10 221.49 L 312.40 215.76 L 315.70 212.20 L 319.00 211.00 L 322.30 212.20 L 325.60 215.76 L 328.90 221.49 L 332.20 229.13 L 335.50 238.30 L 338.80 248.57 L 342.10 259.43 L 345.40 270.37 L 348.70 280.86 L 352.00 290.39 L 355.30 298.51 L 358.60 304.82 L 361.90 309.01 L 365.20 310.90 L 368.50 311.00 L 371.80 311.00 L 375.10 311.00 L 378.40 311.00 L 381.70 311.00 L 385.00 311.00 L 388.30 311.00 L 391.60 311.00 L 394.90 311.00 L 398.20 311.00 L 401.50 311.00 L 404.80 311.00 L 408.10 311.00 L 411.40 311.00 L 414.70 311.00 L 418.00 311.00 L 418.00 311 Z" fill="#c0504d" fill-opacity=".12"/>
+<path d="M 88.00 311.00 L 90.06 311.00 L 92.12 311.00 L 94.19 311.00 L 96.25 311.00 L 98.31 311.00 L 100.38 311.00 L 102.44 311.00 L 104.50 311.00 L 106.56 311.00 L 108.62 311.00 L 110.69 311.00 L 112.75 311.00 L 114.81 311.00 L 116.88 311.00 L 118.94 311.00 L 121.00 311.00 L 123.06 311.00 L 125.12 311.00 L 127.19 311.00 L 129.25 311.00 L 131.31 311.00 L 133.38 311.00 L 135.44 311.00 L 137.50 311.00 L 139.56 311.00 L 141.62 310.65 L 143.69 309.38 L 145.75 307.19 L 147.81 304.14 L 149.88 300.27 L 151.94 295.65 L 154.00 290.39 L 156.06 284.57 L 158.12 278.31 L 160.19 271.72 L 162.25 264.92 L 164.31 258.06 L 166.38 251.25 L 168.44 244.62 L 170.50 238.30 L 172.56 232.41 L 174.62 227.06 L 176.69 222.35 L 178.75 218.37 L 180.81 215.19 L 182.88 212.88 L 184.94 211.47 L 187.00 211.00 L 189.06 211.47 L 191.12 212.88 L 193.19 215.19 L 195.25 218.37 L 197.31 222.35 L 199.38 227.06 L 201.44 232.41 L 203.50 238.30 L 205.56 244.62 L 207.62 251.25 L 209.69 258.06 L 211.75 264.92 L 213.81 271.72 L 215.88 278.31 L 217.94 284.57 L 220.00 290.39 L 222.06 295.65 L 224.12 300.27 L 226.19 304.14 L 228.25 307.19 L 230.31 309.38 L 232.38 310.65 L 234.44 311.00 L 236.50 311.00 L 238.56 311.00 L 240.62 311.00 L 242.69 311.00 L 244.75 311.00 L 246.81 311.00 L 248.88 311.00 L 250.94 311.00 L 253.00 311.00 L 255.06 311.00 L 257.12 311.00 L 259.19 311.00 L 261.25 311.00 L 263.31 311.00 L 265.38 311.00 L 267.44 311.00 L 269.50 311.00 L 271.56 311.00 L 273.62 311.00 L 275.69 311.00 L 277.75 311.00 L 279.81 311.00 L 281.88 311.00 L 283.94 311.00 L 286.00 311.00 L 288.06 311.00 L 290.12 311.00 L 292.19 311.00 L 294.25 311.00 L 296.31 311.00 L 298.38 311.00 L 300.44 311.00 L 302.50 311.00 L 304.56 311.00 L 306.62 311.00 L 308.69 311.00 L 310.75 311.00 L 312.81 311.00 L 314.88 311.00 L 316.94 311.00 L 319.00 311.00 L 321.06 311.00 L 323.12 311.00 L 325.19 311.00 L 327.25 311.00 L 329.31 311.00 L 331.38 311.00 L 333.44 311.00 L 335.50 311.00 L 337.56 311.00 L 339.62 311.00 L 341.69 311.00 L 343.75 311.00 L 345.81 311.00 L 347.88 311.00 L 349.94 311.00 L 352.00 311.00 L 354.06 311.00 L 356.12 311.00 L 358.19 311.00 L 360.25 311.00 L 362.31 311.00 L 364.38 311.00 L 366.44 311.00 L 368.50 311.00 L 370.56 311.00 L 372.62 311.00 L 374.69 311.00 L 376.75 311.00 L 378.81 311.00 L 380.88 311.00 L 382.94 311.00 L 385.00 311.00 L 387.06 311.00 L 389.12 311.00 L 391.19 311.00 L 393.25 311.00 L 395.31 311.00 L 397.38 311.00 L 399.44 311.00 L 401.50 311.00 L 403.56 311.00 L 405.62 311.00 L 407.69 311.00 L 409.75 311.00 L 411.81 311.00 L 413.88 311.00 L 415.94 311.00 L 418.00 311.00" class="w13-score-negative"/>
+<path d="M 88.00 311.00 L 90.06 311.00 L 92.12 311.00 L 94.19 311.00 L 96.25 311.00 L 98.31 311.00 L 100.38 311.00 L 102.44 311.00 L 104.50 311.00 L 106.56 311.00 L 108.62 311.00 L 110.69 311.00 L 112.75 311.00 L 114.81 311.00 L 116.88 311.00 L 118.94 311.00 L 121.00 311.00 L 123.06 311.00 L 125.12 311.00 L 127.19 311.00 L 129.25 311.00 L 131.31 311.00 L 133.38 311.00 L 135.44 311.00 L 137.50 311.00 L 139.56 311.00 L 141.62 311.00 L 143.69 311.00 L 145.75 311.00 L 147.81 311.00 L 149.88 311.00 L 151.94 311.00 L 154.00 311.00 L 156.06 311.00 L 158.12 311.00 L 160.19 311.00 L 162.25 311.00 L 164.31 311.00 L 166.38 311.00 L 168.44 311.00 L 170.50 311.00 L 172.56 311.00 L 174.62 311.00 L 176.69 311.00 L 178.75 311.00 L 180.81 311.00 L 182.88 311.00 L 184.94 311.00 L 187.00 311.00 L 189.06 311.00 L 191.12 311.00 L 193.19 311.00 L 195.25 311.00 L 197.31 311.00 L 199.38 311.00 L 201.44 311.00 L 203.50 311.00 L 205.56 311.00 L 207.62 311.00 L 209.69 311.00 L 211.75 311.00 L 213.81 311.00 L 215.88 311.00 L 217.94 311.00 L 220.00 311.00 L 222.06 311.00 L 224.12 311.00 L 226.19 311.00 L 228.25 311.00 L 230.31 311.00 L 232.38 311.00 L 234.44 311.00 L 236.50 311.00 L 238.56 311.00 L 240.62 311.00 L 242.69 311.00 L 244.75 311.00 L 246.81 311.00 L 248.88 311.00 L 250.94 311.00 L 253.00 311.00 L 255.06 311.00 L 257.12 311.00 L 259.19 311.00 L 261.25 311.00 L 263.31 311.00 L 265.38 311.00 L 267.44 311.00 L 269.50 311.00 L 271.56 311.00 L 273.62 310.65 L 275.69 309.38 L 277.75 307.19 L 279.81 304.14 L 281.88 300.27 L 283.94 295.65 L 286.00 290.39 L 288.06 284.57 L 290.12 278.31 L 292.19 271.72 L 294.25 264.92 L 296.31 258.06 L 298.38 251.25 L 300.44 244.62 L 302.50 238.30 L 304.56 232.41 L 306.62 227.06 L 308.69 222.35 L 310.75 218.37 L 312.81 215.19 L 314.88 212.88 L 316.94 211.47 L 319.00 211.00 L 321.06 211.47 L 323.12 212.88 L 325.19 215.19 L 327.25 218.37 L 329.31 222.35 L 331.38 227.06 L 333.44 232.41 L 335.50 238.30 L 337.56 244.62 L 339.62 251.25 L 341.69 258.06 L 343.75 264.92 L 345.81 271.72 L 347.88 278.31 L 349.94 284.57 L 352.00 290.39 L 354.06 295.65 L 356.12 300.27 L 358.19 304.14 L 360.25 307.19 L 362.31 309.38 L 364.38 310.65 L 366.44 311.00 L 368.50 311.00 L 370.56 311.00 L 372.62 311.00 L 374.69 311.00 L 376.75 311.00 L 378.81 311.00 L 380.88 311.00 L 382.94 311.00 L 385.00 311.00 L 387.06 311.00 L 389.12 311.00 L 391.19 311.00 L 393.25 311.00 L 395.31 311.00 L 397.38 311.00 L 399.44 311.00 L 401.50 311.00 L 403.56 311.00 L 405.62 311.00 L 407.69 311.00 L 409.75 311.00 L 411.81 311.00 L 413.88 311.00 L 415.94 311.00 L 418.00 311.00" class="w13-score-positive"/>
+<line x1="88" y1="311" x2="418" y2="311" class="w13-roc-axis"/>
+<text x="88" y="335" class="w13-roc-label">Lower score</text>
+<text x="418" y="335" text-anchor="end" class="w13-roc-label">Higher score</text>
+<g class="fragment w13-appear" data-fragment-index="0">
+<line x1="253.0" y1="202" x2="253.0" y2="313" class="w13-score-threshold"/>
+<text x="253.0" y="195" text-anchor="middle" class="w13-roc-label">Threshold</text>
+</g><path d="M 126 441 V 616 H 391" class="w13-roc-axis"/>
+<path d="M 126 616 L 391 441" class="w13-roc-chance"/>
+<text x="117" y="622" text-anchor="end" class="w13-roc-label">0</text>
+<text x="117" y="447" text-anchor="end" class="w13-roc-label">1</text>
+<text x="391" y="640" text-anchor="middle" class="w13-roc-label">1</text>
+<text x="258.5" y="660" text-anchor="middle" class="w13-roc-label">False positive rate</text>
+<text transform="translate(89 528.5) rotate(-90)" text-anchor="middle" class="w13-roc-label">True positive rate</text>
+<path d="M 126 616 V 441 H 391" class="w13-roc-curve"/><circle cx="126.00" cy="441.00" r="6" class="fragment w13-appear w13-roc-point" data-fragment-index="0"/><path d="M 550.00 311 L 550.00 310.88 L 553.30 310.83 L 556.60 310.77 L 559.90 310.68 L 563.20 310.56 L 566.50 310.40 L 569.80 310.20 L 573.10 309.93 L 576.40 309.59 L 579.70 309.16 L 583.00 308.61 L 586.30 307.93 L 589.60 307.09 L 592.90 306.07 L 596.20 304.83 L 599.50 303.34 L 602.80 301.57 L 606.10 299.50 L 609.40 297.10 L 612.70 294.34 L 616.00 291.21 L 619.30 287.69 L 622.60 283.79 L 625.90 279.50 L 629.20 274.86 L 632.50 269.89 L 635.80 264.64 L 639.10 259.18 L 642.40 253.58 L 645.70 247.92 L 649.00 242.31 L 652.30 236.85 L 655.60 231.64 L 658.90 226.81 L 662.20 222.46 L 665.50 218.69 L 668.80 215.59 L 672.10 213.25 L 675.40 211.72 L 678.70 211.04 L 682.00 211.22 L 685.30 212.27 L 688.60 214.16 L 691.90 216.83 L 695.20 220.23 L 698.50 224.26 L 701.80 228.83 L 705.10 233.83 L 708.40 239.16 L 711.70 244.70 L 715.00 250.35 L 718.30 255.99 L 721.60 261.54 L 724.90 266.92 L 728.20 272.06 L 731.50 276.89 L 734.80 281.38 L 738.10 285.51 L 741.40 289.25 L 744.70 292.60 L 748.00 295.57 L 751.30 298.17 L 754.60 300.43 L 757.90 302.37 L 761.20 304.01 L 764.50 305.39 L 767.80 306.53 L 771.10 307.48 L 774.40 308.24 L 777.70 308.86 L 781.00 309.36 L 784.30 309.75 L 787.60 310.05 L 790.90 310.29 L 794.20 310.47 L 797.50 310.61 L 800.80 310.72 L 804.10 310.80 L 807.40 310.85 L 810.70 310.90 L 814.00 310.93 L 817.30 310.95 L 820.60 310.96 L 823.90 310.98 L 827.20 310.98 L 830.50 310.99 L 833.80 310.99 L 837.10 311.00 L 840.40 311.00 L 843.70 311.00 L 847.00 311.00 L 850.30 311.00 L 853.60 311.00 L 856.90 311.00 L 860.20 311.00 L 863.50 311.00 L 866.80 311.00 L 870.10 311.00 L 873.40 311.00 L 876.70 311.00 L 880.00 311.00 L 880.00 311 Z" fill="#4f81bd" fill-opacity=".12"/>
+<path d="M 550.00 311 L 550.00 311.00 L 553.30 311.00 L 556.60 311.00 L 559.90 311.00 L 563.20 311.00 L 566.50 311.00 L 569.80 311.00 L 573.10 311.00 L 576.40 311.00 L 579.70 311.00 L 583.00 311.00 L 586.30 311.00 L 589.60 311.00 L 592.90 311.00 L 596.20 310.99 L 599.50 310.99 L 602.80 310.98 L 606.10 310.98 L 609.40 310.96 L 612.70 310.95 L 616.00 310.93 L 619.30 310.90 L 622.60 310.85 L 625.90 310.80 L 629.20 310.72 L 632.50 310.61 L 635.80 310.47 L 639.10 310.29 L 642.40 310.05 L 645.70 309.75 L 649.00 309.36 L 652.30 308.86 L 655.60 308.24 L 658.90 307.48 L 662.20 306.53 L 665.50 305.39 L 668.80 304.01 L 672.10 302.37 L 675.40 300.43 L 678.70 298.17 L 682.00 295.57 L 685.30 292.60 L 688.60 289.25 L 691.90 285.51 L 695.20 281.38 L 698.50 276.89 L 701.80 272.06 L 705.10 266.92 L 708.40 261.54 L 711.70 255.99 L 715.00 250.35 L 718.30 244.70 L 721.60 239.16 L 724.90 233.83 L 728.20 228.83 L 731.50 224.26 L 734.80 220.23 L 738.10 216.83 L 741.40 214.16 L 744.70 212.27 L 748.00 211.22 L 751.30 211.04 L 754.60 211.72 L 757.90 213.25 L 761.20 215.59 L 764.50 218.69 L 767.80 222.46 L 771.10 226.81 L 774.40 231.64 L 777.70 236.85 L 781.00 242.31 L 784.30 247.92 L 787.60 253.58 L 790.90 259.18 L 794.20 264.64 L 797.50 269.89 L 800.80 274.86 L 804.10 279.50 L 807.40 283.79 L 810.70 287.69 L 814.00 291.21 L 817.30 294.34 L 820.60 297.10 L 823.90 299.50 L 827.20 301.57 L 830.50 303.34 L 833.80 304.83 L 837.10 306.07 L 840.40 307.09 L 843.70 307.93 L 847.00 308.61 L 850.30 309.16 L 853.60 309.59 L 856.90 309.93 L 860.20 310.20 L 863.50 310.40 L 866.80 310.56 L 870.10 310.68 L 873.40 310.77 L 876.70 310.83 L 880.00 310.88 L 880.00 311 Z" fill="#c0504d" fill-opacity=".12"/>
+<path d="M 550.00 310.88 L 552.06 310.85 L 554.12 310.82 L 556.19 310.77 L 558.25 310.72 L 560.31 310.66 L 562.38 310.59 L 564.44 310.51 L 566.50 310.40 L 568.56 310.28 L 570.62 310.14 L 572.69 309.97 L 574.75 309.77 L 576.81 309.54 L 578.88 309.28 L 580.94 308.97 L 583.00 308.61 L 585.06 308.21 L 587.12 307.74 L 589.19 307.21 L 591.25 306.61 L 593.31 305.93 L 595.38 305.16 L 597.44 304.30 L 599.50 303.34 L 601.56 302.27 L 603.62 301.09 L 605.69 299.78 L 607.75 298.35 L 609.81 296.78 L 611.88 295.07 L 613.94 293.21 L 616.00 291.21 L 618.06 289.06 L 620.12 286.75 L 622.19 284.29 L 624.25 281.69 L 626.31 278.94 L 628.38 276.05 L 630.44 273.03 L 632.50 269.89 L 634.56 266.64 L 636.62 263.30 L 638.69 259.87 L 640.75 256.39 L 642.81 252.87 L 644.88 249.34 L 646.94 245.81 L 649.00 242.31 L 651.06 238.87 L 653.12 235.52 L 655.19 232.27 L 657.25 229.17 L 659.31 226.24 L 661.38 223.49 L 663.44 220.97 L 665.50 218.69 L 667.56 216.67 L 669.62 214.93 L 671.69 213.50 L 673.75 212.38 L 675.81 211.59 L 677.88 211.12 L 679.94 211.00 L 682.00 211.22 L 684.06 211.78 L 686.12 212.67 L 688.19 213.88 L 690.25 215.40 L 692.31 217.22 L 694.38 219.31 L 696.44 221.67 L 698.50 224.26 L 700.56 227.06 L 702.62 230.04 L 704.69 233.19 L 706.75 236.46 L 708.81 239.85 L 710.88 243.30 L 712.94 246.81 L 715.00 250.35 L 717.06 253.88 L 719.12 257.39 L 721.19 260.86 L 723.25 264.26 L 725.31 267.58 L 727.38 270.80 L 729.44 273.91 L 731.50 276.89 L 733.56 279.74 L 735.62 282.45 L 737.69 285.01 L 739.75 287.43 L 741.81 289.69 L 743.88 291.80 L 745.94 293.76 L 748.00 295.57 L 750.06 297.24 L 752.12 298.77 L 754.19 300.17 L 756.25 301.44 L 758.31 302.59 L 760.38 303.62 L 762.44 304.55 L 764.50 305.39 L 766.56 306.13 L 768.62 306.79 L 770.69 307.37 L 772.75 307.88 L 774.81 308.33 L 776.88 308.72 L 778.94 309.06 L 781.00 309.36 L 783.06 309.61 L 785.12 309.83 L 787.19 310.02 L 789.25 310.18 L 791.31 310.32 L 793.38 310.43 L 795.44 310.53 L 797.50 310.61 L 799.56 310.68 L 801.62 310.74 L 803.69 310.79 L 805.75 310.83 L 807.81 310.86 L 809.88 310.89 L 811.94 310.91 L 814.00 310.93 L 816.06 310.94 L 818.12 310.95 L 820.19 310.96 L 822.25 310.97 L 824.31 310.98 L 826.38 310.98 L 828.44 310.99 L 830.50 310.99 L 832.56 310.99 L 834.62 310.99 L 836.69 310.99 L 838.75 311.00 L 840.81 311.00 L 842.88 311.00 L 844.94 311.00 L 847.00 311.00 L 849.06 311.00 L 851.12 311.00 L 853.19 311.00 L 855.25 311.00 L 857.31 311.00 L 859.38 311.00 L 861.44 311.00 L 863.50 311.00 L 865.56 311.00 L 867.62 311.00 L 869.69 311.00 L 871.75 311.00 L 873.81 311.00 L 875.88 311.00 L 877.94 311.00 L 880.00 311.00" class="w13-score-negative"/>
+<path d="M 550.00 311.00 L 552.06 311.00 L 554.12 311.00 L 556.19 311.00 L 558.25 311.00 L 560.31 311.00 L 562.38 311.00 L 564.44 311.00 L 566.50 311.00 L 568.56 311.00 L 570.62 311.00 L 572.69 311.00 L 574.75 311.00 L 576.81 311.00 L 578.88 311.00 L 580.94 311.00 L 583.00 311.00 L 585.06 311.00 L 587.12 311.00 L 589.19 311.00 L 591.25 311.00 L 593.31 310.99 L 595.38 310.99 L 597.44 310.99 L 599.50 310.99 L 601.56 310.99 L 603.62 310.98 L 605.69 310.98 L 607.75 310.97 L 609.81 310.96 L 611.88 310.95 L 613.94 310.94 L 616.00 310.93 L 618.06 310.91 L 620.12 310.89 L 622.19 310.86 L 624.25 310.83 L 626.31 310.79 L 628.38 310.74 L 630.44 310.68 L 632.50 310.61 L 634.56 310.53 L 636.62 310.43 L 638.69 310.32 L 640.75 310.18 L 642.81 310.02 L 644.88 309.83 L 646.94 309.61 L 649.00 309.36 L 651.06 309.06 L 653.12 308.72 L 655.19 308.33 L 657.25 307.88 L 659.31 307.37 L 661.38 306.79 L 663.44 306.13 L 665.50 305.39 L 667.56 304.55 L 669.62 303.62 L 671.69 302.59 L 673.75 301.44 L 675.81 300.17 L 677.88 298.77 L 679.94 297.24 L 682.00 295.57 L 684.06 293.76 L 686.12 291.80 L 688.19 289.69 L 690.25 287.43 L 692.31 285.01 L 694.38 282.45 L 696.44 279.74 L 698.50 276.89 L 700.56 273.91 L 702.62 270.80 L 704.69 267.58 L 706.75 264.26 L 708.81 260.86 L 710.88 257.39 L 712.94 253.88 L 715.00 250.35 L 717.06 246.81 L 719.12 243.30 L 721.19 239.85 L 723.25 236.46 L 725.31 233.19 L 727.38 230.04 L 729.44 227.06 L 731.50 224.26 L 733.56 221.67 L 735.62 219.31 L 737.69 217.22 L 739.75 215.40 L 741.81 213.88 L 743.88 212.67 L 745.94 211.78 L 748.00 211.22 L 750.06 211.00 L 752.12 211.12 L 754.19 211.59 L 756.25 212.38 L 758.31 213.50 L 760.38 214.93 L 762.44 216.67 L 764.50 218.69 L 766.56 220.97 L 768.62 223.49 L 770.69 226.24 L 772.75 229.17 L 774.81 232.27 L 776.88 235.52 L 778.94 238.87 L 781.00 242.31 L 783.06 245.81 L 785.12 249.34 L 787.19 252.87 L 789.25 256.39 L 791.31 259.87 L 793.38 263.30 L 795.44 266.64 L 797.50 269.89 L 799.56 273.03 L 801.62 276.05 L 803.69 278.94 L 805.75 281.69 L 807.81 284.29 L 809.88 286.75 L 811.94 289.06 L 814.00 291.21 L 816.06 293.21 L 818.12 295.07 L 820.19 296.78 L 822.25 298.35 L 824.31 299.78 L 826.38 301.09 L 828.44 302.27 L 830.50 303.34 L 832.56 304.30 L 834.62 305.16 L 836.69 305.93 L 838.75 306.61 L 840.81 307.21 L 842.88 307.74 L 844.94 308.21 L 847.00 308.61 L 849.06 308.97 L 851.12 309.28 L 853.19 309.54 L 855.25 309.77 L 857.31 309.97 L 859.38 310.14 L 861.44 310.28 L 863.50 310.40 L 865.56 310.51 L 867.62 310.59 L 869.69 310.66 L 871.75 310.72 L 873.81 310.77 L 875.88 310.82 L 877.94 310.85 L 880.00 310.88" class="w13-score-positive"/>
+<line x1="550" y1="311" x2="880" y2="311" class="w13-roc-axis"/>
+<text x="550" y="335" class="w13-roc-label">Lower score</text>
+<text x="880" y="335" text-anchor="end" class="w13-roc-label">Higher score</text>
+<g class="fragment w13-appear" data-fragment-index="0">
+<line x1="715.0" y1="202" x2="715.0" y2="313" class="w13-score-threshold"/>
+<text x="715.0" y="195" text-anchor="middle" class="w13-roc-label">Threshold</text>
+<path d="M 715.00 311 L 715.00 250.35 L 716.65 253.18 L 718.30 255.99 L 719.95 258.78 L 721.60 261.54 L 723.25 264.26 L 724.90 266.92 L 726.55 269.52 L 728.20 272.06 L 729.85 274.51 L 731.50 276.89 L 733.15 279.18 L 734.80 281.38 L 736.45 283.49 L 738.10 285.51 L 739.75 287.43 L 741.40 289.25 L 743.05 290.97 L 744.70 292.60 L 746.35 294.13 L 748.00 295.57 L 749.65 296.92 L 751.30 298.17 L 752.95 299.34 L 754.60 300.43 L 756.25 301.44 L 757.90 302.37 L 759.55 303.22 L 761.20 304.01 L 762.85 304.73 L 764.50 305.39 L 766.15 305.99 L 767.80 306.53 L 769.45 307.03 L 771.10 307.48 L 772.75 307.88 L 774.40 308.24 L 776.05 308.57 L 777.70 308.86 L 779.35 309.12 L 781.00 309.36 L 782.65 309.56 L 784.30 309.75 L 785.95 309.91 L 787.60 310.05 L 789.25 310.18 L 790.90 310.29 L 792.55 310.39 L 794.20 310.47 L 795.85 310.55 L 797.50 310.61 L 799.15 310.67 L 800.80 310.72 L 802.45 310.76 L 804.10 310.80 L 805.75 310.83 L 807.40 310.85 L 809.05 310.88 L 810.70 310.90 L 812.35 310.91 L 814.00 310.93 L 815.65 310.94 L 817.30 310.95 L 818.95 310.96 L 820.60 310.96 L 822.25 310.97 L 823.90 310.98 L 825.55 310.98 L 827.20 310.98 L 828.85 310.99 L 830.50 310.99 L 832.15 310.99 L 833.80 310.99 L 835.45 310.99 L 837.10 311.00 L 838.75 311.00 L 840.40 311.00 L 842.05 311.00 L 843.70 311.00 L 845.35 311.00 L 847.00 311.00 L 848.65 311.00 L 850.30 311.00 L 851.95 311.00 L 853.60 311.00 L 855.25 311.00 L 856.90 311.00 L 858.55 311.00 L 860.20 311.00 L 861.85 311.00 L 863.50 311.00 L 865.15 311.00 L 866.80 311.00 L 868.45 311.00 L 870.10 311.00 L 871.75 311.00 L 873.40 311.00 L 875.05 311.00 L 876.70 311.00 L 878.35 311.00 L 880.00 311.00 L 880.00 311 Z" fill="url(#w13-false-positive)"/><path d="M 550.00 311 L 550.00 311.00 L 551.65 311.00 L 553.30 311.00 L 554.95 311.00 L 556.60 311.00 L 558.25 311.00 L 559.90 311.00 L 561.55 311.00 L 563.20 311.00 L 564.85 311.00 L 566.50 311.00 L 568.15 311.00 L 569.80 311.00 L 571.45 311.00 L 573.10 311.00 L 574.75 311.00 L 576.40 311.00 L 578.05 311.00 L 579.70 311.00 L 581.35 311.00 L 583.00 311.00 L 584.65 311.00 L 586.30 311.00 L 587.95 311.00 L 589.60 311.00 L 591.25 311.00 L 592.90 311.00 L 594.55 310.99 L 596.20 310.99 L 597.85 310.99 L 599.50 310.99 L 601.15 310.99 L 602.80 310.98 L 604.45 310.98 L 606.10 310.98 L 607.75 310.97 L 609.40 310.96 L 611.05 310.96 L 612.70 310.95 L 614.35 310.94 L 616.00 310.93 L 617.65 310.91 L 619.30 310.90 L 620.95 310.88 L 622.60 310.85 L 624.25 310.83 L 625.90 310.80 L 627.55 310.76 L 629.20 310.72 L 630.85 310.67 L 632.50 310.61 L 634.15 310.55 L 635.80 310.47 L 637.45 310.39 L 639.10 310.29 L 640.75 310.18 L 642.40 310.05 L 644.05 309.91 L 645.70 309.75 L 647.35 309.56 L 649.00 309.36 L 650.65 309.12 L 652.30 308.86 L 653.95 308.57 L 655.60 308.24 L 657.25 307.88 L 658.90 307.48 L 660.55 307.03 L 662.20 306.53 L 663.85 305.99 L 665.50 305.39 L 667.15 304.73 L 668.80 304.01 L 670.45 303.22 L 672.10 302.37 L 673.75 301.44 L 675.40 300.43 L 677.05 299.34 L 678.70 298.17 L 680.35 296.92 L 682.00 295.57 L 683.65 294.13 L 685.30 292.60 L 686.95 290.97 L 688.60 289.25 L 690.25 287.43 L 691.90 285.51 L 693.55 283.49 L 695.20 281.38 L 696.85 279.18 L 698.50 276.89 L 700.15 274.51 L 701.80 272.06 L 703.45 269.52 L 705.10 266.92 L 706.75 264.26 L 708.40 261.54 L 710.05 258.78 L 711.70 255.99 L 713.35 253.18 L 715.00 250.35 L 715.00 311 Z" fill="url(#w13-false-negative)"/></g><path d="M 588 441 V 616 H 853" class="w13-roc-axis"/>
+<path d="M 588 616 L 853 441" class="w13-roc-chance"/>
+<text x="579" y="622" text-anchor="end" class="w13-roc-label">0</text>
+<text x="579" y="447" text-anchor="end" class="w13-roc-label">1</text>
+<text x="853" y="640" text-anchor="middle" class="w13-roc-label">1</text>
+<text x="720.5" y="660" text-anchor="middle" class="w13-roc-label">False positive rate</text>
+<text transform="translate(551 528.5) rotate(-90)" text-anchor="middle" class="w13-roc-label">True positive rate</text>
+<path d="M 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 616.00 L 588.00 615.99 L 588.00 615.99 L 588.00 615.99 L 588.00 615.98 L 588.00 615.98 L 588.00 615.97 L 588.00 615.96 L 588.00 615.95 L 588.00 615.93 L 588.00 615.91 L 588.00 615.89 L 588.00 615.86 L 588.00 615.82 L 588.00 615.76 L 588.00 615.70 L 588.00 615.62 L 588.00 615.52 L 588.00 615.40 L 588.00 615.25 L 588.00 615.07 L 588.00 614.86 L 588.00 614.59 L 588.00 614.28 L 588.00 613.91 L 588.00 613.47 L 588.01 612.96 L 588.01 612.36 L 588.01 611.66 L 588.01 610.85 L 588.02 609.91 L 588.02 608.85 L 588.03 607.64 L 588.04 606.27 L 588.06 604.72 L 588.08 603.00 L 588.10 601.08 L 588.13 598.95 L 588.17 596.61 L 588.22 594.05 L 588.28 591.26 L 588.36 588.24 L 588.46 584.98 L 588.58 581.50 L 588.73 577.79 L 588.91 573.86 L 589.13 569.72 L 589.40 565.38 L 589.73 560.86 L 590.13 556.18 L 590.60 551.35 L 591.16 546.40 L 591.83 541.36 L 592.61 536.24 L 593.52 531.09 L 594.58 525.91 L 595.81 520.76 L 597.22 515.64 L 598.83 510.60 L 600.66 505.65 L 602.74 500.82 L 605.08 496.14 L 607.69 491.62 L 610.60 487.28 L 613.82 483.14 L 617.37 479.21 L 621.25 475.50 L 625.47 472.02 L 630.04 468.76 L 634.97 465.74 L 640.24 462.95 L 645.86 460.39 L 651.81 458.05 L 658.08 455.92 L 664.65 454.00 L 671.50 452.28 L 678.59 450.73 L 685.90 449.36 L 693.40 448.15 L 701.03 447.09 L 708.78 446.15 L 716.59 445.34 L 724.41 444.64 L 732.22 444.04 L 739.97 443.53 L 747.60 443.09 L 755.10 442.72 L 762.41 442.41 L 769.50 442.14 L 776.35 441.93 L 782.92 441.75 L 789.19 441.60 L 795.14 441.48 L 800.76 441.38 L 806.03 441.30 L 810.96 441.24 L 815.53 441.18 L 819.75 441.14 L 823.63 441.11 L 827.18 441.09 L 830.40 441.07 L 833.31 441.05 L 835.92 441.04 L 838.26 441.03 L 840.34 441.02 L 842.17 441.02 L 843.78 441.01 L 845.19 441.01 L 846.42 441.01 L 847.48 441.00 L 848.39 441.00 L 849.17 441.00 L 849.84 441.00 L 850.40 441.00 L 850.87 441.00 L 851.27 441.00 L 851.60 441.00 L 851.87 441.00 L 852.09 441.00 L 852.27 441.00 L 852.42 441.00 L 852.54 441.00 L 852.64 441.00 L 852.72 441.00 L 852.78 441.00 L 852.83 441.00 L 852.87 441.00 L 852.90 441.00 L 852.92 441.00 L 852.94 441.00 L 852.96 441.00 L 852.97 441.00 L 852.98 441.00 L 852.98 441.00 L 852.99 441.00 L 852.99 441.00 L 852.99 441.00 L 852.99 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00 L 853.00 441.00" class="w13-roc-curve"/><circle cx="630.04" cy="468.76" r="6" class="fragment w13-appear w13-roc-point" data-fragment-index="0"/>
+<g class="fragment w13-appear" data-fragment-index="0">
+<text x="165" y="374" text-anchor="middle" class="w13-outcome-label w13-score-negative-label">True negatives</text>
+<text x="350" y="374" text-anchor="middle" class="w13-outcome-label w13-score-positive-label">True positives</text>
+<text x="577" y="250" text-anchor="middle" class="w13-outcome-label w13-score-negative-label"><tspan x="577">True</tspan><tspan x="577" dy="24">negatives</tspan></text>
+<text x="858" y="250" text-anchor="middle" class="w13-outcome-label w13-score-positive-label"><tspan x="858">True</tspan><tspan x="858" dy="24">positives</tspan></text>
+<path d="M 704 292 L 650 347" class="w13-outcome-leader w13-fn-leader"/>
+<path d="M 726 292 L 780 347" class="w13-outcome-leader w13-fp-leader"/>
+<text x="650" y="369" text-anchor="middle" class="w13-outcome-label w13-score-positive-label"><tspan x="650">False</tspan><tspan x="650" dy="24">negatives</tspan></text>
+<text x="780" y="369" text-anchor="middle" class="w13-outcome-label w13-score-negative-label"><tspan x="780">False</tspan><tspan x="780" dy="24">positives</tspan></text>
 </g>
-
-<g id="w13-s14-o29" class="fragment w13-appear" data-fragment-index="0">
-<g transform="translate(152.245 367.004) scale(1 1) translate(-160 -56.234)">
-<g id="w13-s14-o17" class="">
-<g transform="translate(248 104)"><line x1="0" y1="0" x2="0" y2="272" fill="none" stroke="#000000" stroke-width="2.667"/></g>
-</g>
-
-<g id="w13-s14-o18" class="">
-<g transform="translate(248 376)"><line x1="0" y1="0" x2="288" y2="0" fill="none" stroke="#000000" stroke-width="2.667"/></g>
-</g>
-
-<g id="w13-s14-o22" class="">
-<g transform="translate(270.516 97.095) rotate(9.862 120.898 148.726)"><path d="M 8.024 297.451 C -1.161 217.085 -10.347 136.719 28.615 87.144 C 67.577 37.569 195.97 10.07 241.796 0" fill="none" stroke="#28405e" stroke-width="1.333"/><foreignObject x="0" y="0" width="241.796" height="297.451" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:center;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:center;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o25" class="">
-<g transform="translate(160 233.29)"><foreignObject x="0" y="0" width="68" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">TPR</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o26" class="">
-<g transform="translate(358.657 378.779)"><foreignObject x="0" y="0" width="68" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">FPR</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o27" class="">
-<g transform="translate(303.805 56.234)"><foreignObject x="0" y="0" width="306.292" height="67.856" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">Receiver Operating Characteristics (ROC)</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o28" class="">
-<g transform="translate(289.586 245.245)"><foreignObject x="0" y="0" width="254.17" height="67.856" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">Area Under Curve (AUC) = 80.23%</span></div></div></foreignObject></g>
-</g>
-</g>
-</g>
-
-<g id="w13-s14-o31" class="">
-<g transform="translate(240.245 39.298) scale(1 1) translate(-77.245 -47.706)">
-<g id="w13-s14-o23" class="">
-<g transform="translate(77.245 80.469) scale(1 1) translate(-24 -427.502)">
-<g id="w13-s14-o15" class="">
-<g transform="translate(344 427.502)"><line x1="0" y1="0" x2="0" y2="272" fill="none" stroke="#595959" stroke-width="2.667"/></g>
-</g>
-
-<g id="w13-s14-o5" class="">
-<g transform="translate(72 463.662)"><path d="M 0 226.844 C 57.2 113.422 114.4 0 166.4 0 C 218.4 0 288.889 189.037 312 226.844" fill="none" stroke="#632523" stroke-width="4"/><foreignObject x="0" y="0" width="312" height="226.844" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o6" class="">
-<g transform="translate(296 463.271)"><path d="M 0 226.844 C 57.2 113.422 114.4 0 166.4 0 C 218.4 0 288.889 189.037 312 226.844" fill="none" stroke="#4f6228" stroke-width="4"/><foreignObject x="0" y="0" width="312" height="226.844" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><br/></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o7" class="">
-<g transform="translate(24 427.502)"><line x1="0" y1="0" x2="0" y2="272" fill="none" stroke="#000000" stroke-width="2.667"/></g>
-</g>
-
-<g id="w13-s14-o9" class="">
-<g transform="translate(24 699.502)"><line x1="0" y1="0" x2="640" y2="0" fill="none" stroke="#000000" stroke-width="2.667"/></g>
-</g>
-
-<g id="w13-s14-o12" class="">
-<g transform="translate(441.366 507.876)"><foreignObject x="0" y="0" width="43.622" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">TP</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o13" class="">
-<g transform="translate(203.669 507.876)"><foreignObject x="0" y="0" width="54.852" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">TN</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o14" class="">
-<g transform="translate(303.805 665.225)"><foreignObject x="0" y="0" width="54.852" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">FN</span></div></div></foreignObject></g>
-</g>
-
-<g id="w13-s14-o16" class="">
-<g transform="translate(338.99 664.774)"><foreignObject x="0" y="0" width="54.852" height="38.775" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:24px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:24px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#000000;font-weight:400;font-style:normal;">FP</span></div></div></foreignObject></g>
-</g>
-</g>
-</g>
-
-<g id="w13-s14-o30" class="">
-<g transform="translate(324.564 47.706)"><foreignObject x="0" y="0" width="195.267" height="32.313" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="w13-text" style="padding:4.8px 9.6px 4.8px 9.6px;justify-content:flex-start;white-space:pre-wrap;height:auto;min-height:100%;"><div class="w13-p" style="font-size:18.667px;line-height:1.15;text-align:left;margin-left:0px;margin-top:0px;margin-bottom:0px;"><span style="font-size:18.667px;font-family:&quot;Calibri&quot;,Arial,sans-serif;color:#404040;font-weight:400;font-style:normal;">Threshold = 0.5</span></div></div></foreignObject></g>
-</g>
-</g>
-</g>
+<text x="480" y="707" text-anchor="middle" class="w13-roc-takeaway">Judge performance on new data.</text>
 </svg></div>
 ```
+
+::: notes
+Use generic positive and negative classes, not a particular model or application. Blue is the actual negative group; red is the actual positive group. Higher scores lead to a positive prediction. The curves and score distributions are illustrative.
+
+Click once to add the thresholds, outcome labels, and ROC operating points. On the left, a threshold in the gap gives true negatives on the left and true positives on the right. There are no false positives or false negatives at that threshold, so the ROC can reach the upper-left corner.
+
+On the right, the threshold cuts through overlapping distributions. Actual negatives below the threshold are true negatives; actual positives above it are true positives. The red hatched tail to the left of the threshold is false negatives. The blue hatched tail to the right is false positives. The labels and leader lines point to those two error regions.
+
+A lower threshold moves more observations into the predicted-positive group: true positives increase, but false positives also increase. A higher threshold moves in the other direction. The ROC traces true positive rate against false positive rate across thresholds. Its marked point corresponds to the threshold shown above it. No ROC calculations or AUC memorization are required here.
+
+Perfect separation is an ideal, not evidence by itself that a model cannot generalize. To check overfitting, compare performance on training data with untouched test data or new observations. An ROC curve alone does not establish whether the model generalizes.
+
+Background: [Google Machine Learning Crash Course: ROC and AUC](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc) and [Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting).
+:::
 
 ## Experiments {#experiments .w13-source data-background-color="#ffffff" data-source-slide="15"}
 
