@@ -41,10 +41,8 @@ const initializeWeek13Training = () => {
     if (printView()) {
       showGuess(section, guesses.length - 1);
     } else if (section.querySelector('#w13-training-repeat.visible')) {
-      if (reducedMotion()) {
-        showGuess(section, guesses.length - 1);
-        return;
-      }
+      // Keep the instructional steps in reduced-motion mode; showGuess disables
+      // smooth movement while the box and example values still update in order.
       showGuess(section, 2, true);
       runs.set(section, [3, 4, 5, 6].map((index, i) =>
         window.setTimeout(() => showGuess(section, index, true), (i + 1) * 1300)
