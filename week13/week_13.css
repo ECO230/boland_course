@@ -49,3 +49,27 @@
   .reveal .w13-source .fragment { opacity: 1; visibility: visible; clip-path: none; }
   .reveal .w13-source .fragment.fade-out { opacity: 0; }
 }
+
+/* Classification and ROC comparison draft, December 2026. */
+.w13-revision-title { font: 700 32px Calibri, Arial, sans-serif; fill: #333333; }
+.w13-classification-prompt { font: 28px Calibri, Arial, sans-serif; fill: #222222; }
+.w13-roc-intro, .w13-roc-takeaway { font: 24px Calibri, Arial, sans-serif; fill: #222222; }
+.w13-roc-heading { font: 700 26px Calibri, Arial, sans-serif; fill: #222222; }
+.w13-roc-label { font: 18px Calibri, Arial, sans-serif; fill: #222222; }
+.w13-score-negative, .w13-score-positive { fill: none; stroke-width: 3; }
+.w13-score-negative { stroke: #4f81bd; }
+.w13-score-positive { stroke: #c0504d; }
+.w13-score-negative-label { fill: #1f497d; }
+.w13-score-positive-label { fill: #a33c39; }
+.w13-score-threshold { stroke: #222222; stroke-width: 2; stroke-dasharray: 6 4; }
+.w13-roc-axis { fill: none; stroke: #333333; stroke-width: 2; }
+.w13-roc-chance { fill: none; stroke: #aaaaaa; stroke-width: 1.5; stroke-dasharray: 6 5; }
+.w13-roc-curve { fill: none; stroke: #1f497d; stroke-width: 4; stroke-linejoin: round; }
+.w13-roc-point { fill: #ffffff; stroke: #1f497d; stroke-width: 3; }
+.w13-roc-divider { stroke: #dddddd; stroke-width: 1; }
+
+.w13-original-highlight { fill: #ffff00; fill-opacity: .3; stroke: #ff0000; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.w13-outcome-label { font: 20px Calibri, Arial, sans-serif; }
+.w13-outcome-leader { fill: none; stroke-width: 1.5; }
+.w13-fn-leader { stroke: #a33c39; }
+.w13-fp-leader { stroke: #1f497d; }

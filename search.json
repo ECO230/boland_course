@@ -3276,6 +3276,41 @@
     "text": "What makes a survey good?\n\nSurvey quality depends on:\n\nwho could be selected\nwho was selected\nwho responded\nwhat they were asked\nwhether the question measured what we think it measured\n\n\n\n\n\n\n\n\nBefore trusting a survey result\n\n\nAsk: who was in the frame, how were they sampled, who responded, and how was the question worded?"
   },
   {
+    "objectID": "week12/readings/response-bias-administrative-error.html",
+    "href": "week12/readings/response-bias-administrative-error.html",
+    "title": "Response Bias and Administrative Error",
+    "section": "",
+    "text": "A random sample can differ from the population by chance. That is random sampling error. Other errors arise from who participates, how people answer, or how the research is carried out. A larger sample does not automatically fix those problems."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#response-bias",
+    "href": "week12/readings/response-bias-administrative-error.html#response-bias",
+    "title": "Response Bias and Administrative Error",
+    "section": "Response bias",
+    "text": "Response bias\nResponse bias occurs when the way people answer systematically distorts what we are trying to measure. Respondents may do this consciously or without realizing it.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nAuspices bias\nKnowing or guessing who sponsors the study changes the answers.\nStudents rate dining more favorably when they think dining services will see their answers.\n\n\nAcquiescence bias\nPeople tend to agree with statements regardless of their content.\nA student agrees both that dining offers enough variety and that it needs more variety, without considering the difference.\n\n\nExtremity bias\nPeople favor the endpoints of a rating scale, even when their views are more moderate.\nA student selects only “very satisfied” or “very dissatisfied” for every dining item.\n\n\nInterviewer bias\nThe interviewer’s presence, characteristics, tone, or reactions influence the answers.\nAn interviewer smiles at positive comments about dining, encouraging more positive responses.\n\n\nSocial desirability bias\nPeople give answers that make them look responsible, acceptable, or successful.\nStudents overstate class attendance or understate how often they skip class.\n\n\n\nSelf-selection bias concerns who responds, rather than how they answer. People who choose to participate may differ from those who do not. For example, students with especially strong dining complaints may be more likely to complete a voluntary survey. It appears under response bias in our lecture chart, but the problem is the makeup of the respondent group.\nNonresponse is different: someone selected or invited does not respond, or skips a question. It creates bias when the missing responses differ in ways that matter for the result. A low response rate alone does not tell us how large that bias is."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#administrative-error",
+    "href": "week12/readings/response-bias-administrative-error.html#administrative-error",
+    "title": "Response Bias and Administrative Error",
+    "section": "Administrative error",
+    "text": "Administrative error\nAdministrative error arises from how researchers organize and carry out the study. These mistakes can occur during recruitment, interviewing, or data processing. Some are accidental; others involve deliberate misconduct.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nInterviewer error\nThe interviewer does not follow the procedure or records an answer incorrectly.\nThe interviewer skips a required question or records “15 minutes” as “50 minutes.”\n\n\nData processing error\nResponses are entered, coded, combined, cleaned, or calculated incorrectly.\nA reversed satisfaction scale is not recoded, so a high score is interpreted as satisfaction when it means dissatisfaction.\n\n\nSample selection error\nThe planned selection procedure is carried out incorrectly or uses an inadequate list.\nA survey intended for all students uses a list that omits off-campus students, or selected students are replaced with nearby friends.\n\n\nInterviewer cheating\nThe interviewer knowingly fabricates responses or claims to have completed work that was not done.\nAn interviewer fills in several questionnaires without contacting the selected students.\n\n\n\nInterviewer error concerns the researcher’s procedure or recording. Interviewer bias concerns the effect on the respondent’s answer. The two can overlap. Sample selection error is also different from an unusual random draw: the selection process itself has gone wrong."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
+    "href": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
+    "title": "Response Bias and Administrative Error",
+    "section": "What can we do about it?",
+    "text": "What can we do about it?\n\nUse neutral questions, protect privacy, and pretest the survey.\nFollow a documented recruitment and interview procedure; train and check interviewers.\nCompare respondent characteristics with known population information. Matching demographics is useful evidence, but does not guarantee that other answers are representative.\nKeep the original responses and check coding, duplicate records, missing values, and calculations.\n\nFor Project 2, identify the errors your proposed study is most exposed to, explain how you would reduce them, and acknowledge what could remain. You are designing the study, not collecting data or carrying out the analysis."
+  },
+  {
+    "objectID": "week12/readings/response-bias-administrative-error.html#background",
+    "href": "week12/readings/response-bias-administrative-error.html#background",
+    "title": "Response Bias and Administrative Error",
+    "section": "Background",
+    "text": "Background\nThe categories follow the Bias Sources chart in the Week 12 lecture. Examples are written for ECO 230. For broader guidance, see the Australian Bureau of Statistics: Types of error and AAPOR: Best Practices for Survey Research."
+  },
+  {
     "objectID": "week13/week_13.html#analytics",
     "href": "week13/week_13.html#analytics",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
@@ -3287,7 +3322,7 @@
     "href": "week13/week_13.html#linear-regression-equations",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Linear Regression Equations",
-    "text": "Linear Regression Equations\nStraight-line, regression, and multiple-regression equations; explanatory labels appear together on click.\n\nLinear Regression\n\n\n\nY = mX + b\n\n\n\nÅ¶ = b0 + b1X\n\n\n\nGeneral equation for a straight line\n\n\n\nEquation for a regression line\n\n\n\nÅ¶ = b0 + b1X1 + b2X2 + b3X3 + b4X4\n\n\n\nEquation for a multiple regression line\n\n\n\nRegression models are used to test if there is a relationship between variables. A regression model is the equation representing the line of best fit:"
+    "text": "Linear Regression Equations\nStraight-line, regression, and multiple-regression equations; explanatory labels appear together on click.\n\nLinear Regression\n\n\n\nY = mX + b\n\n\n\nŶ = b0 + b1X\n\n\n\nGeneral equation for a straight line\n\n\n\nEquation for a regression line\n\n\n\nŶ = b0 + b1X1 + b2X2 + b3X3 + b4X4\n\n\n\nEquation for a multiple regression line\n\n\n\nRegression models are used to test if there is a relationship between variables. A regression model is the equation representing the line of best fit:"
   },
   {
     "objectID": "week13/week_13.html#linear-regression",
@@ -3346,18 +3381,11 @@
     "text": "Using the Model with Our Data\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\nMonitor video stream for faces that can be encoded\n\n\n\n\n\n\n\nCompare encodings vs facial encodings I know\n\n\n\n\n\n\n\nReturn location and name of face that has been detected\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\nA model compares face encodings, locates known faces in video, and passes its output to an application.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUsing the Model with Our Data\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWrite to a databaseWrite to a log fileSend a messageActivate a deviceAlert the authorities\n\n\n\n\n\n\n\nDo something [useful].\n\n\n\n\n\n\n\n[[[ 98 103 102]  [100 105 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  60  76]  [ 34  60  72]] [[ 99 104 103]  [101 106 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  76]  [ 34  60  72]]\n\n\n\n\n\n\n\n[[[ 88 103 102]  [100 218 104]  [101 107 106]  ...,   [ 36  61  77]  [ 35  7  76]  [ 34  60  72]] [[ 99 104 103]  [101 13 105]  [103 109 108]  ...,   [ 37  62  78]  [ 35  60  17]  [ 34  60  72]]"
   },
   {
-    "objectID": "week13/week_13.html#attention-in-a-medical-image",
-    "href": "week13/week_13.html#attention-in-a-medical-image",
-    "title": "Week 13 - Advanced Analytics and Experimental Design",
-    "section": "Attention in a Medical Image",
-    "text": "Attention in a Medical Image\nA chest image; click to reveal the highlighted locations, including the embedded gorilla.\n\n\nA chest image; click to reveal the highlighted locations, including the embedded gorilla."
-  },
-  {
     "objectID": "week13/week_13.html#classification",
     "href": "week13/week_13.html#classification",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Classification",
-    "text": "Classification\nA crowd photograph with three face boxes introduces a customer-response classification question and common classification methods.\n\n\n\n\n\n\n\nClassification\n\n\n\n\n\n\n\n\n\n\n\nWho is likely to respond to our offer?\n\n\n\n\n\n\n\n\nLogistic Regression\n\n\nSupport Vector Machine (SVM)\n\n\nK Nearest Neighbors (K-NN)\n\n\nDecision Tree\n\n\nRandom Forest\n\n\nNaive Bayes\n\n\nNeural Net\n\n\n\n\nThe faces stand for customer records. A response model would use customer data, such as past purchases and responses to offers. The boxes make no claim about these people. Logistic regression connects to the sigmoid example."
+    "text": "Classification\n\nThe original chest CT image appears once in the deck. Click to reveal the same three highlighted regions as the original presentation, including the embedded gorilla. The seven classification methods remain below the image.\n\nClassification\nWhich regions should be flagged for review?\n\n\n  \n  \n  \n\nLogistic Regression\nSupport Vector Machine (SVM)\nK Nearest Neighbors (K-NN)\nDecision Tree\nRandom Forest\nNaive Bayes\nNeural Net\n\n\nThis replaces the separate medical-image slide: show the lung image only once. Click to reveal the same three highlighted regions, at the same image coordinates, as the original presentation. The gorilla is intentionally embedded in the original attention demonstration. Use the image to discuss identifying regions of interest and assigning categories; the highlights are not output from a trained model.\nKeep the methods as a quick list of common approaches. Logistic regression connects to the sigmoid example. A classification rule turns a score into a positive or negative prediction. The ROC slide uses those generic labels rather than a medical or customer-response scenario."
   },
   {
     "objectID": "week13/week_13.html#cluster-analysis",
@@ -3371,7 +3399,7 @@
     "href": "week13/week_13.html#roc-curves",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "ROC Curves",
-    "text": "ROC Curves\nA receiver operating characteristic curve is paired with classification distributions; click to reveal the threshold diagram.\n\nROC Curves\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTPR\n\n\n\nFPR\n\n\n\nReceiver Operating Characteristics (ROC)\n\n\n\nArea Under Curve (AUC) = 80.23%\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTP\n\n\n\nTN\n\n\n\nFN\n\n\n\nFP\n\n\n\n\n\nThreshold = 0.5"
+    "text": "ROC Curves\n\nPerfect separation on the left has a right-angle ROC curve. Overlapping negative and positive score distributions on the right produce a curved ROC. Click to reveal the threshold, true negatives and true positives, and the false-negative and false-positive regions on opposite sides of that threshold.\n\n\n\n\n\nROC Curves\nA threshold separates negative and positive predictions.\n\nPerfect separation\nOverlapping scores\nNegative\nPositive\nNegative\nPositive\n\n\n\n\n\nLower score\nHigher score\n\n\nThreshold\n\n\n0\n1\n1\nFalse positive rate\nTrue positive rate\n\n\n\n\n\nLower score\nHigher score\n\n\nThreshold\n\n\n0\n1\n1\nFalse positive rate\nTrue positive rate\n\n\nTrue negatives\nTrue positives\nTruenegatives\nTruepositives\n\n\nFalsenegatives\nFalsepositives\n\nJudge performance on new data.\n\n\nUse generic positive and negative classes, not a particular model or application. Blue is the actual negative group; red is the actual positive group. Higher scores lead to a positive prediction. The curves and score distributions are illustrative.\nClick once to add the thresholds, outcome labels, and ROC operating points. On the left, a threshold in the gap gives true negatives on the left and true positives on the right. There are no false positives or false negatives at that threshold, so the ROC can reach the upper-left corner.\nOn the right, the threshold cuts through overlapping distributions. Actual negatives below the threshold are true negatives; actual positives above it are true positives. The red hatched tail to the left of the threshold is false negatives. The blue hatched tail to the right is false positives. The labels and leader lines point to those two error regions.\nA lower threshold moves more observations into the predicted-positive group: true positives increase, but false positives also increase. A higher threshold moves in the other direction. The ROC traces true positive rate against false positive rate across thresholds. Its marked point corresponds to the threshold shown above it. No ROC calculations or AUC memorization are required here.\nPerfect separation is an ideal, not evidence by itself that a model cannot generalize. To check overfitting, compare performance on training data with untouched test data or new observations. An ROC curve alone does not establish whether the model generalizes.\nBackground: Google Machine Learning Crash Course: ROC and AUC and Overfitting."
   },
   {
     "objectID": "week13/week_13.html#experiments",
@@ -3399,7 +3427,7 @@
     "href": "week13/week_13.html#demand-characteristics",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Demand Characteristics",
-    "text": "Demand Characteristics\nFive observations draw attention to sensations and behaviors that normally go unnoticed.\n\nDemand Characteristics â€“ Facts to Considerâ€¦\n\n\n\nâ– You hear a â€˜crackleâ€™ in your ears every time you swallow.â– Your nose is constantly in your peripheral vision.â– You can feel your clothes, your socks are constantly touching your feet, how can you NOT feel that?â– You know where all of the keys on your keyboard are.  Or do yoy?â– You have blinked approximately 10 times in the last minute, your brain edited it out for you.\n\n\n\nThe spelling in â€˜Or do yoy?â€™ is intentional. Use it to discuss how consciously thinking about the keyboard can disrupt a familiar action."
+    "text": "Demand Characteristics\nFive observations draw attention to sensations and behaviors that normally go unnoticed.\n\nDemand Characteristics – Facts to Consider…\n\n\n\n■You hear a ‘crackle’ in your ears every time you swallow.■Your nose is constantly in your peripheral vision.■You can feel your clothes, your socks are constantly touching your feet, how can you NOT feel that?■You know where all of the keys on your keyboard are.  Or do yoy?■You have blinked approximately 10 times in the last minute, your brain edited it out for you.\n\n\n\nThe spelling in ‘Or do yoy?’ is intentional. Use it to discuss how consciously thinking about the keyboard can disrupt a familiar action."
   },
   {
     "objectID": "week13/week_13.html#internal-validity",
@@ -3427,7 +3455,7 @@
     "href": "week13/week_13.html#one-group-pretest-posttest-design",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "One Group Pretest-Posttest Design",
-    "text": "One Group Pretest-Posttest Design\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nOne Group Pretest â€“ Posttest Design\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\nExperimental Group\n\n\n\nPre - Treatment\n\n\n\nPost - Treatment"
+    "text": "One Group Pretest-Posttest Design\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nOne Group Pretest – Posttest Design\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\n\nThe same experimental group is shown before and after a beer treatment.\n\n\n\n\nExperimental Group\n\n\n\nPre - Treatment\n\n\n\nPost - Treatment"
   },
   {
     "objectID": "week13/week_13.html#static-group-design-quasiexperimental",
@@ -3441,7 +3469,7 @@
     "href": "week13/week_13.html#randomize",
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Randomize",
-    "text": "Randomize\nDice represent randomization between an elaborate fun party and a plain water party.\n\nRandomize\n\n\n\n\nDice represent randomization between an elaborate fun party and a plain water party.\n\n\n\n\nFUN PARTY!Free BoozeApps â€“nâ€“ ZertsDJ Mahalanobis on the Ones and TwosFun people of your preferred genderPIE!\n\n\n\nNeat Water Party.Triscuit Inspired Crackers.Royalty Free Music.People present."
+    "text": "Randomize\nDice represent randomization between an elaborate fun party and a plain water party.\n\nRandomize\n\n\n\n\nDice represent randomization between an elaborate fun party and a plain water party.\n\n\n\n\nFUN PARTY!Free BoozeApps –n– ZertsDJ Mahalanobis on the Ones and TwosFun people of your preferred genderPIE!\n\n\n\nNeat Water Party.Triscuit Inspired Crackers.Royalty Free Music.People present."
   },
   {
     "objectID": "week13/week_13.html#pretest-posttest-control-group-design",
@@ -3484,40 +3512,5 @@
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Two Way ANOVA: Interaction",
     "text": "Two Way ANOVA: Interaction\nAn interaction plot compares male and female estimated marginal means across alcohol consumption.\n\nTwo Way ANOVA\n\n\n\nInteraction between factors\n\n\n\n\nAn interaction plot compares male and female estimated marginal means across alcohol consumption."
-  },
-  {
-    "objectID": "week12/readings/response-bias-administrative-error.html",
-    "href": "week12/readings/response-bias-administrative-error.html",
-    "title": "Response Bias and Administrative Error",
-    "section": "",
-    "text": "A random sample can differ from the population by chance. That is random sampling error. Other errors arise from who participates, how people answer, or how the research is carried out. A larger sample does not automatically fix those problems."
-  },
-  {
-    "objectID": "week12/readings/response-bias-administrative-error.html#response-bias",
-    "href": "week12/readings/response-bias-administrative-error.html#response-bias",
-    "title": "Response Bias and Administrative Error",
-    "section": "Response bias",
-    "text": "Response bias\nResponse bias occurs when the way people answer systematically distorts what we are trying to measure. Respondents may do this consciously or without realizing it.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nAuspices bias\nKnowing or guessing who sponsors the study changes the answers.\nStudents rate dining more favorably when they think dining services will see their answers.\n\n\nAcquiescence bias\nPeople tend to agree with statements regardless of their content.\nA student agrees both that dining offers enough variety and that it needs more variety, without considering the difference.\n\n\nExtremity bias\nPeople favor the endpoints of a rating scale, even when their views are more moderate.\nA student selects only “very satisfied” or “very dissatisfied” for every dining item.\n\n\nInterviewer bias\nThe interviewer’s presence, characteristics, tone, or reactions influence the answers.\nAn interviewer smiles at positive comments about dining, encouraging more positive responses.\n\n\nSocial desirability bias\nPeople give answers that make them look responsible, acceptable, or successful.\nStudents overstate class attendance or understate how often they skip class.\n\n\n\nSelf-selection bias concerns who responds, rather than how they answer. People who choose to participate may differ from those who do not. For example, students with especially strong dining complaints may be more likely to complete a voluntary survey. It appears under response bias in our lecture chart, but the problem is the makeup of the respondent group.\nNonresponse is different: someone selected or invited does not respond, or skips a question. It creates bias when the missing responses differ in ways that matter for the result. A low response rate alone does not tell us how large that bias is."
-  },
-  {
-    "objectID": "week12/readings/response-bias-administrative-error.html#administrative-error",
-    "href": "week12/readings/response-bias-administrative-error.html#administrative-error",
-    "title": "Response Bias and Administrative Error",
-    "section": "Administrative error",
-    "text": "Administrative error\nAdministrative error arises from how researchers organize and carry out the study. These mistakes can occur during recruitment, interviewing, or data processing. Some are accidental; others involve deliberate misconduct.\n\n\n\n\n\n\n\n\nForm\nWhat happens\nCampus-survey example\n\n\n\n\nInterviewer error\nThe interviewer does not follow the procedure or records an answer incorrectly.\nThe interviewer skips a required question or records “15 minutes” as “50 minutes.”\n\n\nData processing error\nResponses are entered, coded, combined, cleaned, or calculated incorrectly.\nA reversed satisfaction scale is not recoded, so a high score is interpreted as satisfaction when it means dissatisfaction.\n\n\nSample selection error\nThe planned selection procedure is carried out incorrectly or uses an inadequate list.\nA survey intended for all students uses a list that omits off-campus students, or selected students are replaced with nearby friends.\n\n\nInterviewer cheating\nThe interviewer knowingly fabricates responses or claims to have completed work that was not done.\nAn interviewer fills in several questionnaires without contacting the selected students.\n\n\n\nInterviewer error concerns the researcher’s procedure or recording. Interviewer bias concerns the effect on the respondent’s answer. The two can overlap. Sample selection error is also different from an unusual random draw: the selection process itself has gone wrong."
-  },
-  {
-    "objectID": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
-    "href": "week12/readings/response-bias-administrative-error.html#what-can-we-do-about-it",
-    "title": "Response Bias and Administrative Error",
-    "section": "What can we do about it?",
-    "text": "What can we do about it?\n\nUse neutral questions, protect privacy, and pretest the survey.\nFollow a documented recruitment and interview procedure; train and check interviewers.\nCompare respondent characteristics with known population information. Matching demographics is useful evidence, but does not guarantee that other answers are representative.\nKeep the original responses and check coding, duplicate records, missing values, and calculations.\n\nFor Project 2, identify the errors your proposed study is most exposed to, explain how you would reduce them, and acknowledge what could remain. You are designing the study, not collecting data or carrying out the analysis."
-  },
-  {
-    "objectID": "week12/readings/response-bias-administrative-error.html#background",
-    "href": "week12/readings/response-bias-administrative-error.html#background",
-    "title": "Response Bias and Administrative Error",
-    "section": "Background",
-    "text": "Background\nThe categories follow the Bias Sources chart in the Week 12 lecture. Examples are written for ECO 230. For broader guidance, see the Australian Bureau of Statistics: Types of error and AAPOR: Best Practices for Survey Research."
   }
 ]
