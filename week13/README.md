@@ -2,7 +2,9 @@
 
 `week_13.qmd` follows the `Week13_Slides.pptx` reference (the May 2025 copy),
 with the instructor's November 30 and December 3 revisions. The deck has the normal course
-title slide and 29 content slides. Original photographs and participant/treatment
+title slide, three section dividers, and 29 content slides. The sections are
+Analytics and Forecasting, Machine Learning, and Experimental Design.
+Original photographs and participant/treatment
 artwork are in `media/images`; existing identical assets are reused.
 
 The PowerPoint's 4:3 compositions fit proportionally inside the normal

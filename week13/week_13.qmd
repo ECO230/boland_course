@@ -26,6 +26,8 @@ execute:
   message: false
 ---
 
+# Analytics and Forecasting {#analytics-and-forecasting}
+
 ## Analytics {#analytics .w13-source data-background-color="#ffffff" data-source-slide="2"}
 
 ```{=html}
@@ -133,6 +135,8 @@ Regression models are used to test if there is a relationship between variables.
 </g>
 </svg></div>
 ```
+
+# Machine Learning {#machine-learning}
 
 ## Machine Readable Data {#machine-readable-data .w13-source data-background-color="#ffffff" data-source-slide="7"}
 
@@ -1089,6 +1093,8 @@ Perfect separation is an ideal, not evidence by itself that a model cannot gener
 
 Background: [Google Machine Learning Crash Course: ROC and AUC](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc) and [Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting).
 :::
+
+# Experimental Design {#experimental-design}
 
 ## Experiments {#experiments .w13-source data-background-color="#ffffff" data-source-slide="15"}
 
@@ -2379,5 +2385,5 @@ The spelling in 'Or do yoy?' is intentional. Use it to discuss how consciously t
 ```
 
 ```{=html}
-<script src="week_13.js?v=20261130d"></script>
+<script src="week_13.js?v=20261203c"></script>
 ```

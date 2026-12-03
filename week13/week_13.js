@@ -10,7 +10,7 @@ const initializeWeek13Training = () => {
     { box: [50, 30, 58, 62], pixels: [[98, 103, 102], [100, 105, 104], [101, 107, 106], [36, 61, 77], [35, 60, 76], [34, 60, 72]] }
   ];
   const runs = new Map();
-  const trainingSections = () => document.querySelectorAll('section:has(#w13-predicted-box)');
+  const trainingSections = () => document.querySelectorAll('section.w13-source:has(#w13-predicted-box)');
   const printView = () => new URLSearchParams(window.location.search).has('print-pdf');
   const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const stop = section => {
