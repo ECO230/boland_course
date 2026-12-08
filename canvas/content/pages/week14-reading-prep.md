@@ -11,6 +11,19 @@ visibility: course_only
 2. [The Era of Blind Faith in Big Data Must End](https://www.ted.com/talks/cathy_o_neil_the_era_of_blind_faith_in_big_data_must_end#t-419117)
 3. [What Is Even Creepier Than Target Guessing That You Are Pregnant?](https://slate.com/human-interest/2014/06/big-data-whats-even-creepier-than-target-guessing-that-youre-pregnant.html)
 
+## LLMs in research and analysis
+
+1. [How Pew Research Center is - and is not - using AI in our work](https://www.pewresearch.org/decoded/2026/09/28/how-pew-research-center-is-and-is-not-using-ai-in-our-work/)
+
+    Examples of AI-assisted coding and analysis, with clear limits on
+    respondent privacy, human oversight, and disclosure of AI use.
+
+2. [Can AI Stand In for Human Survey-Takers? Not Really](https://www.pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really/)
+
+    Pew compares AI-generated survey responses with real survey results. Read the
+    overview and main charts, and consider what the differences mean for
+    representativeness and the use of synthetic respondents in research.
+
 ## Applied ethics cases
 
 Read the four cases below. For each, identify the decision, people affected,
