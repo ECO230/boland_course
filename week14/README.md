@@ -44,7 +44,8 @@ The Week 14 preparation page has the same reading links in Canvas sections
 4, 11, and 12, without unresolved template variables. Each section's
 `EthicalConsiderations.pdf` downloads successfully, has a PDF signature, and
 matches the original course-export file by SHA-256. The file metadata reports
-it unlocked and visible. The preparation pages currently remain unpublished.
+it unlocked and visible. The preparation pages were published in all three
+sections on December 8, 2026.
 The licensed excerpt stays in Canvas and is not copied into public sources.
 
 | Material | Result |
