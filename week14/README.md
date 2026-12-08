@@ -25,7 +25,13 @@ The public deck is served at
 <https://eco230.github.io/boland_course/week14/week_14.html> and listed as
 Week 14 in the Slides menu. Canvas sections 4, 11, and 12 use the usual
 Week 14 Slides page and Week 14 Slides - Link pair under Lecture. The Canvas
-entries remain unpublished, following the existing Week 14 module state.
+slide page and direct-link entries are published. Parent-module and course
+publication settings are preserved separately.
+
+To verify or reapply this publication state, use
+`../eco230-canvas-ops/canvas/scripts/publish-slide-links.ps1` with
+`canvas/manifests/slide-links-week14.json` and a new S: run directory.
+The original `sync-slide-links.ps1` workflow is for creating unpublished pairs.
 
 Render the specific QMD, using the RStudio-bundled Quarto executable. Follow
 `docs/SCRATCH_STORAGE.md` for the isolated S: build. The reviewed preview is
