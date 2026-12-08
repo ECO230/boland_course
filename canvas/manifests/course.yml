@@ -2560,16 +2560,38 @@ modules:
         position: 8
         management: "canvas_assessment"
         publish_action: "preserve"
+      - key: "week-14-slides"
+        type: "WikiPage"
+        title: "Week 14 Slides"
+        position: 9
+        management: "repository"
+        publish_action: "synchronize"
+        source:
+          path: "week14/week_14.qmd"
+          kind: "slides"
+          published_url: "https://eco230.github.io/boland_course/week14/week_14.html"
+          match_method: "embedded_site_url"
+      - key: "week-14-slides-link"
+        type: "ExternalUrl"
+        title: "Week 14 Slides - Link"
+        position: 10
+        management: "repository"
+        publish_action: "synchronize"
+        source:
+          path: "week14/week_14.qmd"
+          kind: "slides"
+          published_url: "https://eco230.github.io/boland_course/week14/week_14.html"
+          match_method: "direct_site_url"
       - key: "lab"
         type: "ContextModuleSubHeader"
         title: "Lab"
-        position: 9
+        position: 11
         management: "structure"
         publish_action: "synchronize_structure"
       - key: "what-will-the-final-be-like"
         type: "WikiPage"
         title: "What will the final be like?"
-        position: 11
+        position: 13
         management: "repository"
         publish_action: "synchronize"
         source:
@@ -2579,7 +2601,7 @@ modules:
       - key: "how-should-i-study-for-the-traditional-exam-portion"
         type: "WikiPage"
         title: "How should I study for the traditional exam portion?"
-        position: 12
+        position: 14
         management: "repository"
         publish_action: "synchronize"
         source:
@@ -2589,7 +2611,7 @@ modules:
       - key: "how-should-i-study-for-the-practicum"
         type: "WikiPage"
         title: "How should I study for the Practicum?"
-        position: 13
+        position: 15
         management: "repository"
         publish_action: "synchronize"
         source:
@@ -2600,7 +2622,7 @@ modules:
       - key: "practicum-practice"
         type: "DiscussionTopic"
         title: "Practicum Practice"
-        position: 14
+        position: 16
         management: "repository"
         publish_action: "synchronize"
         source:
@@ -2610,19 +2632,19 @@ modules:
       - key: "instructor-solutions-to-practicum-practice"
         type: "WikiPage"
         title: "Instructor Solutions to Practicum Practice"
-        position: 15
+        position: 17
         management: "deferred"
         publish_action: "omit_duplicate"
       - key: "homework"
         type: "ContextModuleSubHeader"
         title: "Homework"
-        position: 16
+        position: 18
         management: "structure"
         publish_action: "synchronize_structure"
       - key: "project-2-research-proposal"
         type: "Assignment"
         title: "Project 2 - Research Proposal"
-        position: 17
+        position: 19
         management: "repository"
         publish_action: "synchronize"
         source:

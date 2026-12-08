@@ -1,12 +1,15 @@
 ---
-title: "Week 14 - Ethics in Business Analytics"
-author: "Mike Boland, MBA"
+title: "Week 14 - Research Ethics"
+author: "Mike Boland"
+resources:
+  - media/images/**
 format:
   revealjs:
     theme:
       - default
       - ../shared/styles/boland-reveal.scss
     css: week_14.css
+    slide-level: 2
     slide-number: true
     hash: true
     center: false
@@ -20,354 +23,138 @@ execute:
   message: false
 ---
 
-# Would you use data you were never meant to see?
+## Ethical Questions {#ethical-relationships}
 
-<br>
+```{=html}
+<div class="w14-relationships">
+<svg viewBox="0 0 1000 510" role="img" aria-labelledby="w14-relationships-title w14-relationships-desc">
+  <title id="w14-relationships-title">Respondents, researchers, and decision makers</title>
+  <desc id="w14-relationships-desc">Two-way arrows connect all three groups. Informed consent defines the relationship.</desc>
+  <defs>
+    <marker id="w14-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="2.5" marker-start="url(#w14-arrow)" marker-end="url(#w14-arrow)">
+    <line x1="338" y1="175" x2="575" y2="70"/>
+    <line x1="332" y1="253" x2="575" y2="430"/>
+    <line x1="718" y1="112" x2="746" y2="410"/>
+  </g>
+  <g fill="currentColor" text-anchor="middle" class="w14-diagram-label">
+    <text x="228" y="218">Respondents</text>
+    <text x="715" y="70">Researchers</text>
+    <text x="717" y="470">Decision Makers</text>
+  </g>
+</svg>
+</div>
+```
 
-::: {.callout-note title="Today's question"}
-How do we make a defensible decision when data creates value **and** creates risk for someone else?
+::: {.w14-consent}
+**Informed Consent:** Contract That Defines the Relationship
 :::
 
 ::: notes
-Open by asking students for a fast yes/no reaction. Do not define ethics yet. Ask what fact would be most likely to change their answer.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 1.
+Source: D14_Slides.pptx, slide 2. Keep the discussion focused on the relationships among the three groups and what informed consent means for each relationship.
 :::
 
-## Ethics is a relationship
+## Ethical Questions {#trolley-problem}
 
-<br>
+```{=html}
+<div class="w14-trolley">
+  <a href="https://www.youtube.com/watch?v=DtRhrfhP5b4">
+    <img src="media/images/trolley-problem.png" alt="A trolley approaches a track switch. Five people are on the straight track and one person is on the side track.">
+  </a>
+</div>
+```
 
-::::: {.w14-roles}
-::: {.w14-role}
-<div class="w14-role-title">People represented</div>
-
-Provide data, behavior, or experiences.
-:::
-
-::: {.w14-role}
-<div class="w14-role-title">Analysts and researchers</div>
-
-Choose what to collect, combine, model, and report.
-:::
-
-::: {.w14-role}
-<div class="w14-role-title">Decision makers</div>
-
-Act on the result and distribute its consequences.
-:::
-:::::
-
-<br>
-
-**Every analytical choice changes at least one of these relationships.**
-
-::: notes
-Connect "respondents" from the old deck to the broader category of people represented in administrative, transactional, sensor, and platform data.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 2.
-:::
-
-## Consent defines the relationship
-
-<br>
-
-:::: {.columns}
-::: {.column width="48%"}
-<div class="w14-subhead">Meaningful consent</div>
-
-- understandable purpose;
-- realistic choice;
-- known uses and recipients;
-- proportionate risks; and
-- a way to ask questions or withdraw when feasible.
-:::
-
-::: {.column width="48%"}
-<div class="w14-subhead">A checkbox is not enough when...</div>
-
-- the new use is unexpected;
-- refusal carries a hidden penalty;
-- data will be combined or inferred;
-- consequences reach beyond the original service; or
-- the explanation is technically true but practically unreadable.
-:::
-::::
-
-::: {.callout-important title="Prime directive"}
-Permission for one purpose is not automatic permission for every profitable purpose.
+::: {.w14-video-links}
+[The Good Place: The Trolley Problem](https://www.youtube.com/watch?v=vfIdNV22LQM) / [Comedy Bites clip](https://www.youtube.com/watch?v=DtRhrfhP5b4)
 :::
 
 ::: notes
-Ask students to distinguish legal acceptance of terms from meaningful, informed consent. The course goal is recognizing the ethical question, not providing legal advice.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 2.
+Source: D14_Slides.pptx, slide 3. Ask students what they would do before playing the clips.
 :::
 
-## Test the decision through six lenses
+## Ethical Questions {#driving-data .w14-case background-color="#000000"}
 
-<br>
-
-| Lens | Ask |
-|---|---|
-| Purpose | What problem are we solving, and is this use necessary? |
-| Permission | Would the people represented reasonably expect this use? |
-| Privacy | What could be revealed, linked, or reidentified? |
-| Fairness | Who benefits, who bears risk, and who could be excluded? |
-| Transparency | Can we explain the data, method, limitations, and decision? |
-| Accountability | Who can stop, correct, appeal, or repair a harmful outcome? |
-
-::: notes
-Use these six lenses for every scenario. Students should learn that an ethics review is a structured analysis, not a search for a magic yes/no rule.
-:::
-
-# Four decisions
-
-## Who gets to reuse driving data? {background-color="#000000"}
-
-::: {.w14-scenario}
-::: {.w14-scenario-kicker}
-CONNECTED VEHICLE DATA
-:::
-
-An automaker records speed, braking, acceleration, and other driving signals. An insurer offers to buy access so it can price policies and investigate disputed claims.
+An automaker includes sensors in its cars which track statistics such as speed,
+application of brakes, and acceleration. An insurer approaches the automaker
+offering to pay for access to the data. The insurer can use this data to adjust
+premiums and uncover lies about what really happened in cases of disputed claims.
 
 ::: {.w14-question}
-Should the automaker sell the data to the insurer?
-:::
-:::
-
-::: notes
-Ask groups to identify the original purpose, the proposed secondary use, affected parties, and one condition that would change their decision.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 4.
-:::
-
-## Secondary use changes the bargain
-
-<br>
-
-:::: {.columns}
-::: {.column width="47%"}
-<div class="w14-subhead">Potential value</div>
-
-- better evidence about a claim;
-- pricing that reflects measured behavior;
-- incentives for safer driving; and
-- faster fraud investigation.
-:::
-
-::: {.column width="47%"}
-<div class="w14-subhead">Potential harm</div>
-
-- unexpected surveillance;
-- inaccurate or context-free signals;
-- higher prices without meaningful appeal; and
-- exposure of passengers or household members who never agreed.
-:::
-::::
-
-::: {.callout-tip title="Before deciding"}
-Specify consent, data minimization, retention, validation, access controls, allowed uses, and an appeal process.
+Should the automaker sell its data to the insurer?
 :::
 
 ::: notes
-Emphasize that a plausible benefit does not erase governance requirements. Ask whether the same data should be available for claim investigation and routine pricing.
-
-[Sources]
-- Scenario adapted from legacy `D14_Slides.pptx`, slide 4.
+Source: D14_Slides.pptx, slide 4.
 :::
 
-## Can a company reveal a pseudonymous user? {background-color="#000000"}
+## Ethical Questions {#messaging-identities .w14-case background-color="#000000"}
 
-::: {.w14-scenario}
-::: {.w14-scenario-kicker}
-IDENTITY INFERENCE
-:::
-
-A messaging user chooses a pseudonym. Other users have stored the person's real name in their contacts, allowing the platform to infer the identity and attach additional demographic information.
+A user of a mobile messaging app registers with a pseudonym of Dip Dopson to
+avoid giving his real name. The terms of service state that users are required
+to use their real names on the service. Many of this user's friends have the
+app and have saved the user's contact information using his real name.
+Therefore, data scientists are able to link this user to his real name
+(Chip Dipson). Once they know Chip's name, they can link additional information
+such as gender, age, and profession.
 
 ::: {.w14-question}
-Should the platform uncover and use the person's real identity?
-:::
-:::
-
-::: notes
-Ask whether a real-name clause in the terms of service resolves the ethical problem. Then ask what the user's behavior communicates about their expectations.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 5.
-:::
-
-## De-identified does not mean harmless
-
-<br>
-
-**Direct identifiers removed**
-
-<div class="w14-arrow" aria-hidden="true">↓</div>
-
-**Records linked with contacts, location, behavior, or public information**
-
-<div class="w14-arrow" aria-hidden="true">↓</div>
-
-**A person or household may become recognizable again**
-
-::: {.callout-warning title="Expectation gap"}
-What a system can infer may exceed what a person believed they disclosed.
+Should the messaging app uncover the real names of users who register with pseudonyms?
 :::
 
 ::: notes
-Separate pseudonymity from anonymity. Ask which combinations of otherwise ordinary fields could make a person recognizable.
-
-[Sources]
-- Scenario adapted from legacy `D14_Slides.pptx`, slide 5.
+Source: D14_Slides.pptx, slide 5.
 :::
 
-## Access does not create permission {background-color="#000000"}
+## Ethical Questions {#intern-access .w14-case background-color="#000000"}
 
-::: {.w14-scenario}
-::: {.w14-scenario-kicker}
-CONFLICT OF INTEREST
-:::
-
-An intern can edit automated risk tags used by colleges. The intern discovers unfavorable tags attached to a family member's profile and has valid credentials to change them.
+You are an intern at a popular social media platform that sells user profile
+data to other businesses, including colleges. Your younger brother,
+Jeffandrew, is applying to college. You find that Jeffandrew's social media
+activities have earned tags such as #immature, #foul_mouthed, and
+#vape_shop_patron. These tags are assigned by an automated algorithm.
+You have credentials to log into the database that stores these tags and alter
+them, as working in this database is part of your job responsibilities.
 
 ::: {.w14-question}
-Should the intern alter the family member's records?
-:::
-:::
-
-::: notes
-The original scenario used a younger brother and named example tags. The replacement keeps the conflict but removes distracting details.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 6.
-:::
-
-## The ethical action fixes the system
-
-<br>
-
-The intern should **not secretly alter one record**.
-
-Instead:
-
-1. preserve the audit trail;
-2. disclose the conflict of interest;
-3. use the documented correction or appeal process;
-4. test whether similar tags are inaccurate for other people; and
-5. escalate a systemic problem rather than creating a private exception.
-
-::: {.callout-important title="Access versus authority"}
-Technical capability answers "Can I?" Governance answers "Am I authorized, accountable, and acting consistently?"
+Should you help your brother out? #teenlife
 :::
 
 ::: notes
-Connect this to database credentials, shared Posit projects, grading data, and any other environment where permission is broader than the legitimate purpose.
-
-[Sources]
-- Scenario adapted from legacy `D14_Slides.pptx`, slide 6.
+Source: D14_Slides.pptx, slide 6. Discuss the situation before offering an answer.
 :::
 
-## A helpful model can still cause harm {background-color="#000000"}
+## Ethical Questions {#healthcare-billing .w14-case background-color="#000000"}
 
-::: {.w14-scenario}
-::: {.w14-scenario-kicker}
-HEALTHCARE PAYMENT RISK
-:::
-
-A healthcare organization predicts who may have trouble paying a bill. The score could connect patients with assistance, but it uses demographic and medical factors and may also affect access before services occur.
+A healthcare provider wants to find patients who are likely to have trouble
+paying their bills before they default on their accounts. A machine learning
+algorithm flags a patient's account with a probability of default (0-100%).
+If the probability is high, the provider can connect the patient with resources
+to help them successfully pay their bill, in some cases before services have
+been performed. The algorithm has identified some demographic factors as
+highly correlated with default. Medical factors such as weight, cholesterol,
+and medication are correlated as well.
 
 ::: {.w14-question}
-Should the organization use the model?
-:::
-:::
-
-::: notes
-Do not let students answer only by pointing to good intentions. Ask them to distinguish a supportive intervention from a punitive one.
-
-[Sources]
-- Legacy `D14_Slides.pptx`, slide 7.
-:::
-
-## The same score can support or punish
-
-<br>
-
-| Supportive use | Punitive use |
-|---|---|
-| Offer financial counseling | Delay or deny care |
-| Simplify payment options | Increase scrutiny without explanation |
-| Connect people with assistance | Use health information unrelated to ability to pay |
-| Let staff review context | Treat the score as an unquestionable fact |
-
-::: {.callout-note title="The model is only part of the system"}
-Evaluate the outcome, training data, error rates, affected groups, intervention, human review, and appeal process together.
+Should the healthcare provider use this algorithm to identify patients who are likely to default on their bills?
 :::
 
 ::: notes
-Ask who experiences false positives and false negatives. A model can be statistically accurate overall and still create unacceptable consequences for a subgroup or use case.
-
-[Sources]
-- Scenario adapted from legacy `D14_Slides.pptx`, slide 7.
+Source: D14_Slides.pptx, slide 7. The example is hypothetical.
 :::
 
-# Make the reasoning visible
+## Ethical Questions {#research-ethics-checklist .w14-checklist}
 
-## Write an ethical decision record
-
-<br>
-
-1. **Purpose:** What decision or benefit justifies the analysis?
-2. **People:** Who is represented, affected, excluded, or able to object?
-3. **Data:** What was collected, inferred, joined, and retained?
-4. **Evidence:** How well does the method work, and for whom?
-5. **Risks:** What foreseeable misuse, error, or unequal consequence exists?
-6. **Controls:** What consent, minimization, review, security, and appeal are required?
-7. **Decision:** Proceed, redesign, restrict, or stop - and who owns that choice?
+- Is it possible to gather informed consent?
+- What risks are involved with this research?
+- Is a research project the best use of resources?
+- Are we glossing over limitations in our model/data?
+- What bias are we introducing?
+- Is our analysis sufficiently transparent?
+- Can we accurately convey our findings to the decision maker?
 
 ::: notes
-This converts the old closing checklist into a record that can be reviewed later. Point out that ethical analysis should be reproducible just like statistical analysis.
-
-[Sources]
-- Expanded from legacy `D14_Slides.pptx`, slide 8.
-:::
-
-## Defend one decision
-
-<br>
-
-Choose one scenario and prepare:
-
-- a **decision**: proceed, redesign, restrict, or stop;
-- the **two strongest reasons** supporting it;
-- the **person most at risk** if you are wrong;
-- one **control or safeguard** you would require; and
-- one **new fact** that could change your answer.
-
-::: {.callout-tip title="Your output"}
-A 60-second recommendation that a decision maker and an affected person could both understand.
-:::
-
-::: notes
-Give small groups a scenario. After reports, ask another group to identify one missing stakeholder or consequence.
-:::
-
-## Can you defend the decision to the people affected?
-
-<br>
-
-::: {.w14-closing}
-Good analysis is not only accurate.
-
-It is **purposeful, proportionate, explainable, contestable, and accountable**.
-:::
-
-::: notes
-Return to the opening question. Ask students which lens changed their first reaction and why.
+Source: D14_Slides.pptx, slide 8. Return to these questions when discussing the ethics and limitations in the Project 2 research proposal. Students are designing the research, not carrying it out.
 :::

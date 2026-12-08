@@ -36,6 +36,7 @@ project:
     - week12/problem_definition.qmd
     - week12/week_12.qmd
     - week13/week_13.qmd
+    - week14/week_14.qmd
     - week07/interpretation_x2.qmd
     - week08/interpretation_tw.qmd
     - week09/interpretation_anlr.qmd
@@ -120,6 +121,8 @@ website:
             file: week12/week_12.qmd
           - text: "Week 13"
             file: week13/week_13.qmd
+          - text: "Week 14"
+            file: week14/week_14.qmd
       - text: "Interpretation"
         menu:
           - text: "Chi-square Tests"
