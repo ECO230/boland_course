@@ -1,88 +1,62 @@
-.reveal .slides section.has-dark-background h1,
-.reveal .slides section.has-dark-background h2,
-.reveal .slides section.has-dark-background p,
-.reveal .slides section.has-dark-background li {
-  color: #ffffff;
+/* Week 14 source-specific compositions. Course typography stays in the theme. */
+.reveal .w14-relationships {
+  max-width: 900px;
+  margin: 0.3rem auto 0;
+  color: #222222;
 }
-
-.w14-roles {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+.reveal .w14-relationships svg {
+  display: block;
+  width: 100%;
+  height: 450px;
+}
+.reveal .w14-diagram-label {
+  font-family: inherit;
+  font-size: 30px;
+  font-weight: 700;
+}
+.reveal .w14-consent {
+  margin: 0.7rem auto 0;
+  text-align: center;
+  font-size: 27px;
+  color: #c0504d;
+}
+.reveal .w14-trolley {
+  margin: 1.5rem auto 0;
   max-width: 1000px;
+}
+.reveal .w14-trolley img {
+  display: block;
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
   margin: 0 auto;
 }
-
-.w14-role {
-  min-width: 0;
-  padding: 0.9rem;
-  border-top: 5px solid #4f81bd;
-  background: #f7f7f7;
+.reveal .w14-video-links {
+  margin: 1.2rem auto 0;
+  text-align: center;
+  font-size: 21px;
 }
-
-.w14-role:nth-child(2) {
-  border-top-color: #8064a2;
-}
-
-.w14-role:nth-child(3) {
-  border-top-color: #9bbb59;
-}
-
-.w14-role-title,
-.w14-subhead {
-  margin-top: 0;
-  margin-bottom: 0.45rem;
-  font-size: 1.1rem;
-  font-weight: 800;
-  line-height: 1.15;
-}
-
-.w14-scenario {
-  max-width: 940px;
-  margin: 1.8rem auto 0;
+.reveal .slides section.w14-case h2,
+.reveal .slides section.w14-case > p {
   color: #ffffff;
-  font-size: 1.2rem;
-  line-height: 1.42;
 }
-
-.w14-scenario-kicker {
-  margin-bottom: 0.7rem;
-  color: #9bbb59;
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.11em;
+.reveal .slides section.w14-case > p {
+  margin-top: 1.1rem;
+  font-size: 27px;
+  line-height: 1.5;
 }
-
-.w14-question {
-  margin-top: 1.4rem;
-  padding-left: 0.8rem;
-  border-left: 6px solid #c0504d;
-  color: #ffffff;
-  font-size: 1.45rem;
-  font-weight: 750;
-  line-height: 1.25;
+.reveal .w14-question {
+  max-width: 1000px;
+  margin: 1.2rem auto 0;
+  color: #ffff00;
+  font-size: 29px;
+  font-style: italic;
+  line-height: 1.4;
 }
-
-.w14-arrow {
-  margin: 0.2rem 0;
-  color: #4f81bd;
-  font-size: 2.2rem;
-  font-weight: 800;
-  line-height: 1;
+.reveal .slides section.w14-checklist > ul {
+  margin-top: 1.2rem;
+  font-size: 27px;
 }
-
-.w14-closing {
-  max-width: 900px;
-  margin: 2rem auto 0;
-  padding: 1.2rem 1.4rem;
-  border-left: 8px solid #1f497d;
-  background: #f7f7f7;
-  font-size: 1.45rem;
-  line-height: 1.45;
-}
-
-@media (max-width: 900px) {
-  .w14-roles {
-    grid-template-columns: 1fr;
-  }
+.reveal .slides section.w14-checklist li {
+  margin-bottom: 0.75em;
 }

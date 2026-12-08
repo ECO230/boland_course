@@ -3512,5 +3512,54 @@
     "title": "Week 13 - Advanced Analytics and Experimental Design",
     "section": "Two Way ANOVA: Interaction",
     "text": "Two Way ANOVA: Interaction\nAn interaction plot compares male and female estimated marginal means across alcohol consumption.\n\nTwo Way ANOVA\n\n\n\nInteraction between factors\n\n\n\n\nAn interaction plot compares male and female estimated marginal means across alcohol consumption."
+  },
+  {
+    "objectID": "week14/week_14.html#ethical-relationships",
+    "href": "week14/week_14.html#ethical-relationships",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\n\n\n  Respondents, researchers, and decision makers\n  Two-way arrows connect all three groups. Informed consent defines the relationship.\n  \n    \n      \n    \n  \n  \n    \n    \n    \n  \n  \n    Respondents\n    Researchers\n    Decision Makers\n  \n\n\n\nInformed Consent: Contract That Defines the Relationship\n\n\nSource: D14_Slides.pptx, slide 2. Keep the discussion focused on the relationships among the three groups and what informed consent means for each relationship."
+  },
+  {
+    "objectID": "week14/week_14.html#trolley-problem",
+    "href": "week14/week_14.html#trolley-problem",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\n\n  \n    \n  \n\n\nThe Good Place: The Trolley Problem / Comedy Bites clip\n\n\nSource: D14_Slides.pptx, slide 3. Ask students what they would do before playing the clips."
+  },
+  {
+    "objectID": "week14/week_14.html#driving-data",
+    "href": "week14/week_14.html#driving-data",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\nAn automaker includes sensors in its cars which track statistics such as speed, application of brakes, and acceleration. An insurer approaches the automaker offering to pay for access to the data. The insurer can use this data to adjust premiums and uncover lies about what really happened in cases of disputed claims.\n\nShould the automaker sell its data to the insurer?\n\n\nSource: D14_Slides.pptx, slide 4."
+  },
+  {
+    "objectID": "week14/week_14.html#messaging-identities",
+    "href": "week14/week_14.html#messaging-identities",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\nA user of a mobile messaging app registers with a pseudonym of Dip Dopson to avoid giving his real name. The terms of service state that users are required to use their real names on the service. Many of this userâ€™s friends have the app and have saved the userâ€™s contact information using his real name. Therefore, data scientists are able to link this user to his real name (Chip Dipson). Once they know Chipâ€™s name, they can link additional information such as gender, age, and profession.\n\nShould the messaging app uncover the real names of users who register with pseudonyms?\n\n\nSource: D14_Slides.pptx, slide 5."
+  },
+  {
+    "objectID": "week14/week_14.html#intern-access",
+    "href": "week14/week_14.html#intern-access",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\nYou are an intern at a popular social media platform that sells user profile data to other businesses, including colleges. Your younger brother, Jeffandrew, is applying to college. You find that Jeffandrewâ€™s social media activities have earned tags such as #immature, #foul_mouthed, and #vape_shop_patron. These tags are assigned by an automated algorithm. You have credentials to log into the database that stores these tags and alter them, as working in this database is part of your job responsibilities.\n\nShould you help your brother out? #teenlife\n\n\nSource: D14_Slides.pptx, slide 6. Discuss the situation before offering an answer."
+  },
+  {
+    "objectID": "week14/week_14.html#healthcare-billing",
+    "href": "week14/week_14.html#healthcare-billing",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\nA healthcare provider wants to find patients who are likely to have trouble paying their bills before they default on their accounts. A machine learning algorithm flags a patientâ€™s account with a probability of default (0-100%). If the probability is high, the provider can connect the patient with resources to help them successfully pay their bill, in some cases before services have been performed. The algorithm has identified some demographic factors as highly correlated with default. Medical factors such as weight, cholesterol, and medication are correlated as well.\n\nShould the healthcare provider use this algorithm to identify patients who are likely to default on their bills?\n\n\nSource: D14_Slides.pptx, slide 7. The example is hypothetical."
+  },
+  {
+    "objectID": "week14/week_14.html#research-ethics-checklist",
+    "href": "week14/week_14.html#research-ethics-checklist",
+    "title": "Week 14 - Research Ethics",
+    "section": "Ethical Questions",
+    "text": "Ethical Questions\n\nIs it possible to gather informed consent?\nWhat risks are involved with this research?\nIs a research project the best use of resources?\nAre we glossing over limitations in our model/data?\nWhat bias are we introducing?\nIs our analysis sufficiently transparent?\nCan we accurately convey our findings to the decision maker?\n\n\nSource: D14_Slides.pptx, slide 8. Return to these questions when discussing the ethics and limitations in the Project 2 research proposal. Students are designing the research, not carrying it out."
   }
 ]
