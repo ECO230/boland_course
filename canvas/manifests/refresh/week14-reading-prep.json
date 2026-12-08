@@ -16,6 +16,7 @@
       },
       "validation": {
         "required_text": [
+          "Research ethics and data use",
           "LLMs in research and analysis",
           "https://www.pewresearch.org/decoded/2026/09/28/how-pew-research-center-is-and-is-not-using-ai-in-our-work/",
           "respondent privacy",
@@ -24,7 +25,7 @@
           "Ethical Considerations in Business Research",
           "Applied ethics cases"
         ],
-        "forbidden_text": ["{{", "}}"]
+        "forbidden_text": ["{{", "}}", "Complete before class"]
       }
     }
   ]

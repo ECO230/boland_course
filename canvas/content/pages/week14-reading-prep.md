@@ -5,7 +5,7 @@ canvas_type: page
 visibility: course_only
 ---
 
-## Complete before class
+## Research ethics and data use
 
 1. [Ethical Considerations in Business Research]({{ canvas_file_ethicalconsiderations_pdf_url }})
 2. [The Era of Blind Faith in Big Data Must End](https://www.ted.com/talks/cathy_o_neil_the_era_of_blind_faith_in_big_data_must_end#t-419117)
