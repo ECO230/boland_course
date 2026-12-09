@@ -48,7 +48,7 @@ if the proposed study were carried out.
 <td style="border: 1px solid #b8b8b8; padding: 0.6em; text-align: left; vertical-align: top;">10</td>
 </tr>
 <tr>
-<td style="border: 1px solid #b8b8b8; padding: 0.6em; text-align: left; vertical-align: top;">Red Team critique exercise</td>
+<td style="border: 1px solid #b8b8b8; padding: 0.6em; text-align: left; vertical-align: top;">Individual peer review</td>
 <td style="border: 1px solid #b8b8b8; padding: 0.6em; text-align: left; vertical-align: top;">Week 14, in class</td>
 <td style="border: 1px solid #b8b8b8; padding: 0.6em; text-align: left; vertical-align: top;">10</td>
 </tr>
@@ -125,9 +125,10 @@ develop the proposal.
 
 ### Week 14 Format
 
-Teams will work in small sets of two or three teams. One team presents while
-the other team or teams critique the proposal. Rotate so every team presents
-and critiques. In a three-team set, two teams critique each presentation.
+Teams will break into the subgroups assigned in class. One team pitches while
+the other students listen and review. Rotate so every team presents. Each
+student reviews two or three other teams' pitches, as assigned, using their
+own two-sided worksheet.
 
 ### Research Proposal Pitch - 10 Points
 
@@ -135,14 +136,22 @@ Explain the problem, research question, proposed study design, reasons for
 your design choices, and the main risks or limitations. Respond to questions
 about how you would sample, measure, and collect information.
 
-### Red Team Critique Exercise - 10 Points
+### Individual Peer Review - 10 Points
 
-Examine the other team's sampling, measures, design, conclusions, and ethical
-considerations. Identify specific weaknesses and suggest changes the team
-could make. Discuss your feedback with the presenting team.
+Examine each proposal's decision maker, research question, population, sampling
+frame, selection method, measures, design, limitations, and ethics. Use the
+method-specific prompts that fit the proposed study. Identify a specific
+strength, suggest a feasible improvement or question to resolve, and explain
+whether you would support funding the study as proposed or with changes.
 
-The critique is part of the in-class exercise. Use the Canvas Red Team review
-activity during class. Its 10 points are included in the Project 2 rubric.
+The critique is part of the in-class exercise. Each student completes their own
+two-sided peer-review worksheet for the two or three teams assigned in class,
+shares feedback with each presenting team before turning it in, and hands in the worksheet for the
+10 individual critique points included in Project 2. The Week 14 Lab page in
+Canvas provides the instructions and a replacement Word worksheet. Pitch points
+are awarded separately to the presenting team. Keep a photo before handing in
+the paper worksheet; no worksheet upload is required. Presenting teams should
+keep the feedback to guide revisions to their written research proposals.
 
 ## Written Research Proposal
 

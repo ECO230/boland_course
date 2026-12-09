@@ -105,3 +105,6 @@ This is a **pass/fail team progress checkpoint** under the existing
 complete account of your data check, analysis progress or blocker, and next step.
 A successful test or finished analysis is not required. Use the due date shown
 in Canvas and on your section's timeline.
+
+An incomplete milestone may result in a **20-point deduction from the final
+Project 1 score** under that policy. This checkpoint is assessed per team.

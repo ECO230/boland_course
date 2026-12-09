@@ -48,4 +48,7 @@ Submit in **Prep Work: Analysis Plan** in Canvas by the deadline on your section
 
 ## Grading Basis
 
-This is the project preparation checkpoint described in the [Project 1 Prompt](project_1_prompt.qmd). See that prompt for the existing prep-work policy and the section timeline for deadlines.
+This is a required Project 1 preparation checkpoint. An incomplete milestone
+may result in a **20-point deduction from the final Project 1 score** under the
+[prep-work policy](project_1_prompt.qmd#prep-work). This checkpoint is assessed
+per team. See the section timeline for deadlines.
